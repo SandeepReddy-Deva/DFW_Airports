@@ -1,0 +1,101 @@
+flight_number,airline,flight_status,departure_airport,arrival_airport,scheduled_departure,scheduled_arrival,ingestion_time
+JL12,Japan Airlines,scheduled,Haneda Airport,Dallas/Fort Worth International,2026-05-19T10:45:00+00:00,2026-05-19T08:30:00+00:00,2026-05-18T16:23:05.768386
+AA8139,American Airlines,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,2026-05-18T16:23:05.768386
+QF7,Qantas,scheduled,Sydney Kingsford Smith Airport,Dallas/Fort Worth International,2026-05-19T12:00:00+00:00,2026-05-19T12:30:00+00:00,2026-05-18T16:23:05.768386
+WY6461,Oman Air,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,2026-05-18T16:23:05.768386
+WB1168,RwandAir,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,2026-05-18T16:23:05.768386
+UL3003,SriLankan Airlines,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,2026-05-18T16:23:05.768386
+MH9731,Malaysia Airlines,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,2026-05-18T16:23:05.768386
+B65566,JetBlue,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,2026-05-18T16:23:05.768386
+AS5821,AlphaSky,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,2026-05-18T16:23:05.768386
+KE31,Korean Air,scheduled,Seoul (Incheon),Dallas/Fort Worth International,2026-05-19T09:30:00+00:00,2026-05-19T08:10:00+00:00,2026-05-18T16:23:05.768386
+DL7869,Delta Air Lines,scheduled,Seoul (Incheon),Dallas/Fort Worth International,2026-05-19T09:30:00+00:00,2026-05-19T08:10:00+00:00,2026-05-18T16:23:05.768386
+QR731,Qatar Airways,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,2026-05-18T16:23:05.768386
+EK221,Emirates,scheduled,Dubai,Dallas/Fort Worth International,2026-05-19T02:00:00+00:00,2026-05-19T09:40:00+00:00,2026-05-18T16:23:05.768386
+KE8245,Korean Air,active,Seoul (Incheon),Dallas/Fort Worth International,2026-05-19T01:35:00+00:00,2026-05-19T00:25:00+00:00,2026-05-18T16:23:05.768386
+BA1669,British Airways,active,Seattle-Tacoma International,Dallas/Fort Worth International,2026-05-18T14:10:00+00:00,2026-05-18T20:15:00+00:00,2026-05-18T16:23:05.768386
+QF3128,Qantas,scheduled,LaGuardia,Dallas/Fort Worth International,2026-05-18T17:58:00+00:00,2026-05-18T21:08:00+00:00,2026-05-18T16:23:05.768386
+QR8772,Qatar Airways,scheduled,Blue Grass,Dallas/Fort Worth International,2026-05-18T18:36:00+00:00,2026-05-18T20:11:00+00:00,2026-05-18T16:23:05.768386
+QR9487,Qatar Airways,active,Denver International,Dallas/Fort Worth International,2026-05-18T14:41:00+00:00,2026-05-18T17:48:00+00:00,2026-05-18T16:23:05.768386
+QF4303,Qantas,active,Denver International,Dallas/Fort Worth International,2026-05-18T14:41:00+00:00,2026-05-18T17:48:00+00:00,2026-05-18T16:23:05.768386
+IB4706,Iberia,active,Denver International,Dallas/Fort Worth International,2026-05-18T14:41:00+00:00,2026-05-18T17:48:00+00:00,2026-05-18T16:23:05.768386
+G36351,GOL,active,Denver International,Dallas/Fort Worth International,2026-05-18T14:41:00+00:00,2026-05-18T17:48:00+00:00,2026-05-18T16:23:05.768386
+BA6560,British Airways,active,Denver International,Dallas/Fort Worth International,2026-05-18T14:41:00+00:00,2026-05-18T17:48:00+00:00,2026-05-18T16:23:05.768386
+QR8206,Qatar Airways,scheduled,Mc Ghee Tyson,Dallas/Fort Worth International,2026-05-18T18:54:00+00:00,2026-05-18T20:29:00+00:00,2026-05-18T16:23:05.768386
+F93423,Frontier,scheduled,LaGuardia,Dallas/Fort Worth International,2026-05-18T22:55:00+00:00,2026-05-19T01:49:00+00:00,2026-05-18T16:23:05.768386
+UA1117,United Airlines,scheduled,George Bush Intercontinental,Dallas/Fort Worth International,2026-05-18T22:08:00+00:00,2026-05-18T23:30:00+00:00,2026-05-18T16:23:05.768386
+NZ6512,Air New Zealand,active,George Bush Intercontinental,Dallas/Fort Worth International,2026-05-18T14:45:00+00:00,2026-05-18T16:09:00+00:00,2026-05-18T16:23:05.768386
+CM1319,Copa Airlines,active,George Bush Intercontinental,Dallas/Fort Worth International,2026-05-18T14:45:00+00:00,2026-05-18T16:09:00+00:00,2026-05-18T16:23:05.768386
+FX1058,FedEx,scheduled,Fort Worth Alliance,Dallas/Fort Worth International,2026-05-18T21:23:00+00:00,2026-05-18T21:37:00+00:00,2026-05-18T16:23:05.768386
+AA1391,American Airlines,scheduled,Charlotte Douglas,Dallas/Fort Worth International,2026-05-18T22:37:00+00:00,2026-05-19T00:32:00+00:00,2026-05-18T16:23:05.768386
+AS4479,AlphaSky,scheduled,Nashville International,Dallas/Fort Worth International,2026-05-18T18:07:00+00:00,2026-05-18T20:24:00+00:00,2026-05-18T16:23:05.768386
+DL818,Delta Air Lines,scheduled,Hartsfield-jackson Atlanta International,Dallas/Fort Worth International,2026-05-18T23:05:00+00:00,2026-05-19T00:35:00+00:00,2026-05-18T16:23:05.768386
+QF4631,Qantas,scheduled,Orlando International,Dallas/Fort Worth International,2026-05-18T18:01:00+00:00,2026-05-18T20:07:00+00:00,2026-05-18T16:23:05.768386
+G36349,GOL,scheduled,Orlando International,Dallas/Fort Worth International,2026-05-18T18:01:00+00:00,2026-05-18T20:07:00+00:00,2026-05-18T16:23:05.768386
+BA4708,British Airways,scheduled,Orlando International,Dallas/Fort Worth International,2026-05-18T18:01:00+00:00,2026-05-18T20:07:00+00:00,2026-05-18T16:23:05.768386
+QR9301,Qatar Airways,scheduled,El Paso International Airport,Dallas/Fort Worth International,2026-05-18T17:28:00+00:00,2026-05-18T20:20:00+00:00,2026-05-18T16:23:05.768386
+WS7019,WestJet,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:51:00+00:00,2026-05-18T17:42:00+00:00,2026-05-18T16:23:05.768386
+VS1771,Virgin Atlantic,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:51:00+00:00,2026-05-18T17:42:00+00:00,2026-05-18T16:23:05.768386
+KL5720,KLM,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:51:00+00:00,2026-05-18T17:42:00+00:00,2026-05-18T16:23:05.768386
+AF2989,Air France,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:51:00+00:00,2026-05-18T17:42:00+00:00,2026-05-18T16:23:05.768386
+QF3183,Qantas,active,Charlotte Douglas,Dallas/Fort Worth International,2026-05-18T16:28:00+00:00,2026-05-18T18:35:00+00:00,2026-05-18T16:23:05.768386
+GF4198,Gulf Air,active,Charlotte Douglas,Dallas/Fort Worth International,2026-05-18T16:28:00+00:00,2026-05-18T18:35:00+00:00,2026-05-18T16:23:05.768386
+G36136,GOL,active,Charlotte Douglas,Dallas/Fort Worth International,2026-05-18T16:28:00+00:00,2026-05-18T18:35:00+00:00,2026-05-18T16:23:05.768386
+BA6855,British Airways,active,Charlotte Douglas,Dallas/Fort Worth International,2026-05-18T16:28:00+00:00,2026-05-18T18:35:00+00:00,2026-05-18T16:23:05.768386
+WS6931,WestJet,active,Hartsfield-jackson Atlanta International,Dallas/Fort Worth International,2026-05-18T14:47:00+00:00,2026-05-18T16:07:00+00:00,2026-05-18T16:23:05.768386
+VS5077,Virgin Atlantic,active,Hartsfield-jackson Atlanta International,Dallas/Fort Worth International,2026-05-18T14:47:00+00:00,2026-05-18T16:07:00+00:00,2026-05-18T16:23:05.768386
+KL5108,KLM,active,Hartsfield-jackson Atlanta International,Dallas/Fort Worth International,2026-05-18T14:47:00+00:00,2026-05-18T16:07:00+00:00,2026-05-18T16:23:05.768386
+KE3151,Korean Air,active,Hartsfield-jackson Atlanta International,Dallas/Fort Worth International,2026-05-18T14:47:00+00:00,2026-05-18T16:07:00+00:00,2026-05-18T16:23:05.768386
+AF2660,Air France,active,Hartsfield-jackson Atlanta International,Dallas/Fort Worth International,2026-05-18T14:47:00+00:00,2026-05-18T16:07:00+00:00,2026-05-18T16:23:05.768386
+RJ7174,Royal Jordanian,scheduled,San Antonio International,Dallas/Fort Worth International,2026-05-18T20:31:00+00:00,2026-05-18T21:49:00+00:00,2026-05-18T16:23:05.768386
+QF4380,Qantas,scheduled,San Antonio International,Dallas/Fort Worth International,2026-05-18T20:31:00+00:00,2026-05-18T21:49:00+00:00,2026-05-18T16:23:05.768386
+QR7617,Qatar Airways,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:42:00+00:00,2026-05-18T17:49:00+00:00,2026-05-18T16:23:05.768386
+QF4663,Qantas,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:42:00+00:00,2026-05-18T17:49:00+00:00,2026-05-18T16:23:05.768386
+GF4255,Gulf Air,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:42:00+00:00,2026-05-18T17:49:00+00:00,2026-05-18T16:23:05.768386
+G36434,GOL,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:42:00+00:00,2026-05-18T17:49:00+00:00,2026-05-18T16:23:05.768386
+AC3371,Air Canada,active,Denver International,Dallas/Fort Worth International,2026-05-18T13:55:00+00:00,2026-05-18T17:03:00+00:00,2026-05-18T16:23:05.768386
+AA3729,American Airlines,scheduled,Midland International,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:46:00+00:00,2026-05-18T16:23:05.768386
+QF4889,Qantas,scheduled,Midland International,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:46:00+00:00,2026-05-18T16:23:05.768386
+BA4852,British Airways,scheduled,Midland International,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:46:00+00:00,2026-05-18T16:23:05.768386
+AS4031,AlphaSky,scheduled,Midland International,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:46:00+00:00,2026-05-18T16:23:05.768386
+AA3689,American Airlines,scheduled,Lubbock Preston Smith International,Dallas/Fort Worth International,2026-05-18T20:22:00+00:00,2026-05-18T21:42:00+00:00,2026-05-18T16:23:05.768386
+QF3092,Qantas,scheduled,Lubbock Preston Smith International,Dallas/Fort Worth International,2026-05-18T20:22:00+00:00,2026-05-18T21:42:00+00:00,2026-05-18T16:23:05.768386
+IB8155,Iberia,scheduled,Lubbock Preston Smith International,Dallas/Fort Worth International,2026-05-18T20:22:00+00:00,2026-05-18T21:42:00+00:00,2026-05-18T16:23:05.768386
+GF4295,Gulf Air,scheduled,Lubbock Preston Smith International,Dallas/Fort Worth International,2026-05-18T20:22:00+00:00,2026-05-18T21:42:00+00:00,2026-05-18T16:23:05.768386
+BA4860,British Airways,scheduled,Lubbock Preston Smith International,Dallas/Fort Worth International,2026-05-18T20:22:00+00:00,2026-05-18T21:42:00+00:00,2026-05-18T16:23:05.768386
+AS4766,AlphaSky,scheduled,Lubbock Preston Smith International,Dallas/Fort Worth International,2026-05-18T20:22:00+00:00,2026-05-18T21:42:00+00:00,2026-05-18T16:23:05.768386
+F92564,Frontier,scheduled,Los Angeles International,Dallas/Fort Worth International,2026-05-18T18:56:00+00:00,2026-05-19T00:14:00+00:00,2026-05-18T16:23:05.768386
+DL420,Delta Air Lines,scheduled,Los Angeles International,Dallas/Fort Worth International,2026-05-18T18:55:00+00:00,2026-05-18T23:54:00+00:00,2026-05-18T16:23:05.768386
+AA2767,American Airlines,scheduled,Los Angeles International,Dallas/Fort Worth International,2026-05-18T18:50:00+00:00,2026-05-18T23:52:00+00:00,2026-05-18T16:23:05.768386
+RJ7048,Royal Jordanian,scheduled,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T16:50:00+00:00,2026-05-18T21:42:00+00:00,2026-05-18T16:23:05.768386
+QF3114,Qantas,scheduled,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T16:50:00+00:00,2026-05-18T21:42:00+00:00,2026-05-18T16:23:05.768386
+GF4318,Gulf Air,scheduled,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T16:50:00+00:00,2026-05-18T21:42:00+00:00,2026-05-18T16:23:05.768386
+CX7664,Cathay Pacific,scheduled,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T16:50:00+00:00,2026-05-18T21:42:00+00:00,2026-05-18T16:23:05.768386
+Y42061,Volaris,active,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T13:55:00+00:00,2026-05-18T19:02:00+00:00,2026-05-18T16:23:05.768386
+QR9229,Qatar Airways,active,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T12:52:00+00:00,2026-05-18T17:50:00+00:00,2026-05-18T16:23:05.768386
+QF4607,Qantas,active,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T12:52:00+00:00,2026-05-18T17:50:00+00:00,2026-05-18T16:23:05.768386
+IB8010,Iberia,active,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T12:52:00+00:00,2026-05-18T17:50:00+00:00,2026-05-18T16:23:05.768386
+G36281,GOL,active,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T12:52:00+00:00,2026-05-18T17:50:00+00:00,2026-05-18T16:23:05.768386
+BA2466,British Airways,active,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T12:52:00+00:00,2026-05-18T17:50:00+00:00,2026-05-18T16:23:05.768386
+AA3660,American Airlines,scheduled,Mid-Continent,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:50:00+00:00,2026-05-18T16:23:05.768386
+RJ7143,Royal Jordanian,scheduled,Mid-Continent,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:50:00+00:00,2026-05-18T16:23:05.768386
+QF4845,Qantas,scheduled,Mid-Continent,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:50:00+00:00,2026-05-18T16:23:05.768386
+BA1883,British Airways,scheduled,Mid-Continent,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:50:00+00:00,2026-05-18T16:23:05.768386
+AS6536,AlphaSky,scheduled,Mid-Continent,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:50:00+00:00,2026-05-18T16:23:05.768386
+UA1949,United Airlines,scheduled,George Bush Intercontinental,Dallas/Fort Worth International,2026-05-18T20:25:00+00:00,2026-05-18T21:56:00+00:00,2026-05-18T16:23:05.768386
+AA3519,American Airlines,scheduled,William P Hobby,Dallas/Fort Worth International,2026-05-18T20:21:00+00:00,2026-05-18T21:50:00+00:00,2026-05-18T16:23:05.768386
+QF3031,Qantas,scheduled,William P Hobby,Dallas/Fort Worth International,2026-05-18T20:21:00+00:00,2026-05-18T21:50:00+00:00,2026-05-18T16:23:05.768386
+BA4433,British Airways,scheduled,William P Hobby,Dallas/Fort Worth International,2026-05-18T20:21:00+00:00,2026-05-18T21:50:00+00:00,2026-05-18T16:23:05.768386
+AS4544,AlphaSky,scheduled,William P Hobby,Dallas/Fort Worth International,2026-05-18T20:21:00+00:00,2026-05-18T21:50:00+00:00,2026-05-18T16:23:05.768386
+AS6621,AlphaSky,scheduled,El Paso International Airport,Dallas/Fort Worth International,2026-05-18T17:28:00+00:00,2026-05-18T20:20:00+00:00,2026-05-18T16:23:05.768386
+DL1207,Delta Air Lines,scheduled,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T21:15:00+00:00,2026-05-18T23:11:00+00:00,2026-05-18T16:23:05.768386
+AA3542,American Airlines,scheduled,Corpus Christi International Airport,Dallas/Fort Worth International,2026-05-18T20:10:00+00:00,2026-05-18T21:42:00+00:00,2026-05-18T16:23:05.768386
+GF4225,Gulf Air,scheduled,Corpus Christi International Airport,Dallas/Fort Worth International,2026-05-18T20:10:00+00:00,2026-05-18T21:42:00+00:00,2026-05-18T16:23:05.768386
+BA1831,British Airways,scheduled,Corpus Christi International Airport,Dallas/Fort Worth International,2026-05-18T20:10:00+00:00,2026-05-18T21:42:00+00:00,2026-05-18T16:23:05.768386
+AS6719,AlphaSky,scheduled,Corpus Christi International Airport,Dallas/Fort Worth International,2026-05-18T20:10:00+00:00,2026-05-18T21:42:00+00:00,2026-05-18T16:23:05.768386
+UA8377,United Airlines,scheduled,Pierre Elliott Trudeau International,Dallas/Fort Worth International,2026-05-18T18:25:00+00:00,2026-05-18T21:45:00+00:00,2026-05-18T16:23:05.768386
+AA3904,American Airlines,scheduled,Northwest Arkansas Regional,Dallas/Fort Worth International,2026-05-18T20:20:00+00:00,2026-05-18T21:49:00+00:00,2026-05-18T16:23:05.768386
+GF6835,Gulf Air,scheduled,Northwest Arkansas Regional,Dallas/Fort Worth International,2026-05-18T20:20:00+00:00,2026-05-18T21:49:00+00:00,2026-05-18T16:23:05.768386
+BA5742,British Airways,scheduled,Northwest Arkansas Regional,Dallas/Fort Worth International,2026-05-18T20:20:00+00:00,2026-05-18T21:49:00+00:00,2026-05-18T16:23:05.768386
+AS6897,AlphaSky,scheduled,Northwest Arkansas Regional,Dallas/Fort Worth International,2026-05-18T20:20:00+00:00,2026-05-18T21:49:00+00:00,2026-05-18T16:23:05.768386
+AA4103,American Airlines,scheduled,Tulsa International,Dallas/Fort Worth International,2026-05-18T20:16:00+00:00,2026-05-18T21:39:00+00:00,2026-05-18T16:23:05.768386

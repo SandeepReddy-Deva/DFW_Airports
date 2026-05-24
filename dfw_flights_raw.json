@@ -1,0 +1,5584 @@
+{
+    "pagination": {
+        "limit": 100,
+        "offset": 0,
+        "count": 100,
+        "total": 6529
+    },
+    "data": [
+        {
+            "flight_date": "2026-05-19",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Haneda Airport",
+                "timezone": "Asia/Tokyo",
+                "iata": "HND",
+                "icao": "RJTT",
+                "terminal": "3",
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-19T10:45:00+00:00",
+                "estimated": "2026-05-19T10:45:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-19T08:30:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Japan Airlines",
+                "iata": "JL",
+                "icao": "JTL"
+            },
+            "flight": {
+                "number": "12",
+                "iata": "JL12",
+                "icao": "JTL12",
+                "codeshared": null
+            },
+            "aircraft": null,
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-19",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Doha International",
+                "timezone": "Asia/Qatar",
+                "iata": "DOH",
+                "icao": "OTHH",
+                "terminal": null,
+                "gate": "C10",
+                "delay": null,
+                "scheduled": "2026-05-19T01:25:00+00:00",
+                "estimated": "2026-05-19T01:25:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-19T10:35:00+00:00",
+                "delay": 10,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "American Airlines",
+                "iata": "AA",
+                "icao": "AAL"
+            },
+            "flight": {
+                "number": "8139",
+                "iata": "AA8139",
+                "icao": "AAL8139",
+                "codeshared": {
+                    "airline_name": "qatar airways",
+                    "airline_iata": "qr",
+                    "airline_icao": "qtr",
+                    "flight_number": "731",
+                    "flight_iata": "qr731",
+                    "flight_icao": "qtr731"
+                }
+            },
+            "aircraft": null,
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-19",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Sydney Kingsford Smith Airport",
+                "timezone": "Australia/Sydney",
+                "iata": "SYD",
+                "icao": "YSSY",
+                "terminal": "1",
+                "gate": "9",
+                "delay": null,
+                "scheduled": "2026-05-19T12:00:00+00:00",
+                "estimated": "2026-05-19T12:00:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-19T12:30:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qantas",
+                "iata": "QF",
+                "icao": "QFA"
+            },
+            "flight": {
+                "number": "7",
+                "iata": "QF7",
+                "icao": "QFA7",
+                "codeshared": null
+            },
+            "aircraft": null,
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-19",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Doha International",
+                "timezone": "Asia/Qatar",
+                "iata": "DOH",
+                "icao": "OTHH",
+                "terminal": null,
+                "gate": "C10",
+                "delay": null,
+                "scheduled": "2026-05-19T01:25:00+00:00",
+                "estimated": "2026-05-19T01:25:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-19T10:35:00+00:00",
+                "delay": 10,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Oman Air",
+                "iata": "WY",
+                "icao": "OMA"
+            },
+            "flight": {
+                "number": "6461",
+                "iata": "WY6461",
+                "icao": "OMA6461",
+                "codeshared": {
+                    "airline_name": "qatar airways",
+                    "airline_iata": "qr",
+                    "airline_icao": "qtr",
+                    "flight_number": "731",
+                    "flight_iata": "qr731",
+                    "flight_icao": "qtr731"
+                }
+            },
+            "aircraft": null,
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-19",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Doha International",
+                "timezone": "Asia/Qatar",
+                "iata": "DOH",
+                "icao": "OTHH",
+                "terminal": null,
+                "gate": "C10",
+                "delay": null,
+                "scheduled": "2026-05-19T01:25:00+00:00",
+                "estimated": "2026-05-19T01:25:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-19T10:35:00+00:00",
+                "delay": 10,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "RwandAir",
+                "iata": "WB",
+                "icao": "RWD"
+            },
+            "flight": {
+                "number": "1168",
+                "iata": "WB1168",
+                "icao": "RWD1168",
+                "codeshared": {
+                    "airline_name": "qatar airways",
+                    "airline_iata": "qr",
+                    "airline_icao": "qtr",
+                    "flight_number": "731",
+                    "flight_iata": "qr731",
+                    "flight_icao": "qtr731"
+                }
+            },
+            "aircraft": null,
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-19",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Doha International",
+                "timezone": "Asia/Qatar",
+                "iata": "DOH",
+                "icao": "OTHH",
+                "terminal": null,
+                "gate": "C10",
+                "delay": null,
+                "scheduled": "2026-05-19T01:25:00+00:00",
+                "estimated": "2026-05-19T01:25:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-19T10:35:00+00:00",
+                "delay": 10,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "SriLankan Airlines",
+                "iata": "UL",
+                "icao": "ALK"
+            },
+            "flight": {
+                "number": "3003",
+                "iata": "UL3003",
+                "icao": "ALK3003",
+                "codeshared": {
+                    "airline_name": "qatar airways",
+                    "airline_iata": "qr",
+                    "airline_icao": "qtr",
+                    "flight_number": "731",
+                    "flight_iata": "qr731",
+                    "flight_icao": "qtr731"
+                }
+            },
+            "aircraft": null,
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-19",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Doha International",
+                "timezone": "Asia/Qatar",
+                "iata": "DOH",
+                "icao": "OTHH",
+                "terminal": null,
+                "gate": "C10",
+                "delay": null,
+                "scheduled": "2026-05-19T01:25:00+00:00",
+                "estimated": "2026-05-19T01:25:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-19T10:35:00+00:00",
+                "delay": 10,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Malaysia Airlines",
+                "iata": "MH",
+                "icao": "MAS"
+            },
+            "flight": {
+                "number": "9731",
+                "iata": "MH9731",
+                "icao": "MAS9731",
+                "codeshared": {
+                    "airline_name": "qatar airways",
+                    "airline_iata": "qr",
+                    "airline_icao": "qtr",
+                    "flight_number": "731",
+                    "flight_iata": "qr731",
+                    "flight_icao": "qtr731"
+                }
+            },
+            "aircraft": null,
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-19",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Doha International",
+                "timezone": "Asia/Qatar",
+                "iata": "DOH",
+                "icao": "OTHH",
+                "terminal": null,
+                "gate": "C10",
+                "delay": null,
+                "scheduled": "2026-05-19T01:25:00+00:00",
+                "estimated": "2026-05-19T01:25:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-19T10:35:00+00:00",
+                "delay": 10,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "JetBlue",
+                "iata": "B6",
+                "icao": "JBU"
+            },
+            "flight": {
+                "number": "5566",
+                "iata": "B65566",
+                "icao": "JBU5566",
+                "codeshared": {
+                    "airline_name": "qatar airways",
+                    "airline_iata": "qr",
+                    "airline_icao": "qtr",
+                    "flight_number": "731",
+                    "flight_iata": "qr731",
+                    "flight_icao": "qtr731"
+                }
+            },
+            "aircraft": null,
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-19",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Doha International",
+                "timezone": "Asia/Qatar",
+                "iata": "DOH",
+                "icao": "OTHH",
+                "terminal": null,
+                "gate": "C10",
+                "delay": null,
+                "scheduled": "2026-05-19T01:25:00+00:00",
+                "estimated": "2026-05-19T01:25:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-19T10:35:00+00:00",
+                "delay": 10,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "AlphaSky",
+                "iata": "AS",
+                "icao": "JAG"
+            },
+            "flight": {
+                "number": "5821",
+                "iata": "AS5821",
+                "icao": "JAG5821",
+                "codeshared": {
+                    "airline_name": "qatar airways",
+                    "airline_iata": "qr",
+                    "airline_icao": "qtr",
+                    "flight_number": "731",
+                    "flight_iata": "qr731",
+                    "flight_icao": "qtr731"
+                }
+            },
+            "aircraft": null,
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-19",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Seoul (Incheon)",
+                "timezone": "Asia/Seoul",
+                "iata": "ICN",
+                "icao": "RKSI",
+                "terminal": "2",
+                "gate": "216",
+                "delay": null,
+                "scheduled": "2026-05-19T09:30:00+00:00",
+                "estimated": "2026-05-19T09:30:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-19T08:10:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Korean Air",
+                "iata": "KE",
+                "icao": "KAL"
+            },
+            "flight": {
+                "number": "31",
+                "iata": "KE31",
+                "icao": "KAL31",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "71C085"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-19",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Seoul (Incheon)",
+                "timezone": "Asia/Seoul",
+                "iata": "ICN",
+                "icao": "RKSI",
+                "terminal": "2",
+                "gate": "218",
+                "delay": null,
+                "scheduled": "2026-05-19T09:30:00+00:00",
+                "estimated": "2026-05-19T09:30:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-19T08:10:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Delta Air Lines",
+                "iata": "DL",
+                "icao": "DAL"
+            },
+            "flight": {
+                "number": "7869",
+                "iata": "DL7869",
+                "icao": "DAL7869",
+                "codeshared": {
+                    "airline_name": "korean air",
+                    "airline_iata": "ke",
+                    "airline_icao": "kal",
+                    "flight_number": "31",
+                    "flight_iata": "ke31",
+                    "flight_icao": "kal31"
+                }
+            },
+            "aircraft": null,
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-19",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Doha International",
+                "timezone": "Asia/Qatar",
+                "iata": "DOH",
+                "icao": "OTHH",
+                "terminal": null,
+                "gate": "C10",
+                "delay": null,
+                "scheduled": "2026-05-19T01:25:00+00:00",
+                "estimated": "2026-05-19T01:25:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-19T10:35:00+00:00",
+                "delay": 10,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qatar Airways",
+                "iata": "QR",
+                "icao": "QTR"
+            },
+            "flight": {
+                "number": "731",
+                "iata": "QR731",
+                "icao": "QTR731",
+                "codeshared": null
+            },
+            "aircraft": null,
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-19",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Dubai",
+                "timezone": "Asia/Dubai",
+                "iata": "DXB",
+                "icao": "OMDB",
+                "terminal": "3",
+                "gate": "B26",
+                "delay": null,
+                "scheduled": "2026-05-19T02:00:00+00:00",
+                "estimated": "2026-05-19T02:00:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-19T09:40:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Emirates",
+                "iata": "EK",
+                "icao": "UAE"
+            },
+            "flight": {
+                "number": "221",
+                "iata": "EK221",
+                "icao": "UAE221",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "896179"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-19",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Seoul (Incheon)",
+                "timezone": "Asia/Seoul",
+                "iata": "ICN",
+                "icao": "RKSI",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-19T01:35:00+00:00",
+                "estimated": "2026-05-19T01:35:00+00:00",
+                "actual": "2026-05-19T01:39:00+00:00",
+                "estimated_runway": "2026-05-19T01:39:00+00:00",
+                "actual_runway": "2026-05-19T01:39:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": null,
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-19T00:25:00+00:00",
+                "delay": 5,
+                "estimated": "2026-05-18T23:35:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Korean Air",
+                "iata": "KE",
+                "icao": "KAL"
+            },
+            "flight": {
+                "number": "8245",
+                "iata": "KE8245",
+                "icao": "KAL8245",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "71BE17"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Seattle-Tacoma International",
+                "timezone": "America/Los_Angeles",
+                "iata": "SEA",
+                "icao": "KSEA",
+                "terminal": null,
+                "gate": "D11",
+                "delay": null,
+                "scheduled": "2026-05-18T14:10:00+00:00",
+                "estimated": "2026-05-18T14:10:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C35",
+                "baggage": "C26",
+                "scheduled": "2026-05-18T20:15:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "British Airways",
+                "iata": "BA",
+                "icao": "BAW"
+            },
+            "flight": {
+                "number": "1669",
+                "iata": "BA1669",
+                "icao": "BAW1669",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "717",
+                    "flight_iata": "aa717",
+                    "flight_icao": "aal717"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A75B65"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "LaGuardia",
+                "timezone": "America/New_York",
+                "iata": "LGA",
+                "icao": "KLGA",
+                "terminal": "B",
+                "gate": "17",
+                "delay": null,
+                "scheduled": "2026-05-18T17:58:00+00:00",
+                "estimated": "2026-05-18T17:58:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "A",
+                "gate": "A18",
+                "baggage": "A17",
+                "scheduled": "2026-05-18T21:08:00+00:00",
+                "delay": 31,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qantas",
+                "iata": "QF",
+                "icao": "QFA"
+            },
+            "flight": {
+                "number": "3128",
+                "iata": "QF3128",
+                "icao": "QFA3128",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3234",
+                    "flight_iata": "aa3234",
+                    "flight_icao": "aal3234"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A187BA"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Blue Grass",
+                "timezone": "America/New_York",
+                "iata": "LEX",
+                "icao": "KLEX",
+                "terminal": null,
+                "gate": "B1",
+                "delay": null,
+                "scheduled": "2026-05-18T18:36:00+00:00",
+                "estimated": "2026-05-18T18:36:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B43",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T20:11:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qatar Airways",
+                "iata": "QR",
+                "icao": "QTR"
+            },
+            "flight": {
+                "number": "8772",
+                "iata": "QR8772",
+                "icao": "QTR8772",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3695",
+                    "flight_iata": "aa3695",
+                    "flight_icao": "aal3695"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A3A4ED"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Denver International",
+                "timezone": "America/Denver",
+                "iata": "DEN",
+                "icao": "KDEN",
+                "terminal": null,
+                "gate": "C30",
+                "delay": null,
+                "scheduled": "2026-05-18T14:41:00+00:00",
+                "estimated": "2026-05-18T14:41:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "A",
+                "gate": "A13",
+                "baggage": "A16",
+                "scheduled": "2026-05-18T17:48:00+00:00",
+                "delay": 31,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qatar Airways",
+                "iata": "QR",
+                "icao": "QTR"
+            },
+            "flight": {
+                "number": "9487",
+                "iata": "QR9487",
+                "icao": "QTR9487",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "420",
+                    "flight_iata": "aa420",
+                    "flight_icao": "aal420"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A7869B"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Denver International",
+                "timezone": "America/Denver",
+                "iata": "DEN",
+                "icao": "KDEN",
+                "terminal": null,
+                "gate": "C30",
+                "delay": null,
+                "scheduled": "2026-05-18T14:41:00+00:00",
+                "estimated": "2026-05-18T14:41:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "A",
+                "gate": "A13",
+                "baggage": "A16",
+                "scheduled": "2026-05-18T17:48:00+00:00",
+                "delay": 31,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qantas",
+                "iata": "QF",
+                "icao": "QFA"
+            },
+            "flight": {
+                "number": "4303",
+                "iata": "QF4303",
+                "icao": "QFA4303",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "420",
+                    "flight_iata": "aa420",
+                    "flight_icao": "aal420"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A7869B"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Denver International",
+                "timezone": "America/Denver",
+                "iata": "DEN",
+                "icao": "KDEN",
+                "terminal": null,
+                "gate": "C30",
+                "delay": null,
+                "scheduled": "2026-05-18T14:41:00+00:00",
+                "estimated": "2026-05-18T14:41:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "A",
+                "gate": "A13",
+                "baggage": "A16",
+                "scheduled": "2026-05-18T17:48:00+00:00",
+                "delay": 31,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Iberia",
+                "iata": "IB",
+                "icao": "IBE"
+            },
+            "flight": {
+                "number": "4706",
+                "iata": "IB4706",
+                "icao": "IBE4706",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "420",
+                    "flight_iata": "aa420",
+                    "flight_icao": "aal420"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A7869B"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Denver International",
+                "timezone": "America/Denver",
+                "iata": "DEN",
+                "icao": "KDEN",
+                "terminal": null,
+                "gate": "C30",
+                "delay": null,
+                "scheduled": "2026-05-18T14:41:00+00:00",
+                "estimated": "2026-05-18T14:41:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "A",
+                "gate": "A13",
+                "baggage": "A16",
+                "scheduled": "2026-05-18T17:48:00+00:00",
+                "delay": 31,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "GOL",
+                "iata": "G3",
+                "icao": "GLO"
+            },
+            "flight": {
+                "number": "6351",
+                "iata": "G36351",
+                "icao": "GLO6351",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "420",
+                    "flight_iata": "aa420",
+                    "flight_icao": "aal420"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A7869B"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Denver International",
+                "timezone": "America/Denver",
+                "iata": "DEN",
+                "icao": "KDEN",
+                "terminal": null,
+                "gate": "C30",
+                "delay": null,
+                "scheduled": "2026-05-18T14:41:00+00:00",
+                "estimated": "2026-05-18T14:41:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "A",
+                "gate": "A13",
+                "baggage": "A16",
+                "scheduled": "2026-05-18T17:48:00+00:00",
+                "delay": 31,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "British Airways",
+                "iata": "BA",
+                "icao": "BAW"
+            },
+            "flight": {
+                "number": "6560",
+                "iata": "BA6560",
+                "icao": "BAW6560",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "420",
+                    "flight_iata": "aa420",
+                    "flight_icao": "aal420"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A7869B"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Mc Ghee Tyson",
+                "timezone": "America/New_York",
+                "iata": "TYS",
+                "icao": "KTYS",
+                "terminal": null,
+                "gate": "12",
+                "delay": null,
+                "scheduled": "2026-05-18T18:54:00+00:00",
+                "estimated": "2026-05-18T18:54:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C8",
+                "baggage": "C4",
+                "scheduled": "2026-05-18T20:29:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qatar Airways",
+                "iata": "QR",
+                "icao": "QTR"
+            },
+            "flight": {
+                "number": "8206",
+                "iata": "QR8206",
+                "icao": "QTR8206",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3069",
+                    "flight_iata": "aa3069",
+                    "flight_icao": "aal3069"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "ACD5AD"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "LaGuardia",
+                "timezone": "America/New_York",
+                "iata": "LGA",
+                "icao": "KLGA",
+                "terminal": "B",
+                "gate": "42",
+                "delay": null,
+                "scheduled": "2026-05-18T22:55:00+00:00",
+                "estimated": "2026-05-18T22:55:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": null,
+                "baggage": "32",
+                "scheduled": "2026-05-19T01:49:00+00:00",
+                "delay": 19,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Frontier",
+                "iata": "F9",
+                "icao": "FFT"
+            },
+            "flight": {
+                "number": "3423",
+                "iata": "F93423",
+                "icao": "FFT3423",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A958D2"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "George Bush Intercontinental",
+                "timezone": "America/Chicago",
+                "iata": "IAH",
+                "icao": "KIAH",
+                "terminal": "E",
+                "gate": "21",
+                "delay": null,
+                "scheduled": "2026-05-18T22:08:00+00:00",
+                "estimated": "2026-05-18T22:08:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E6",
+                "baggage": "E4",
+                "scheduled": "2026-05-18T23:30:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "United Airlines",
+                "iata": "UA",
+                "icao": "UAL"
+            },
+            "flight": {
+                "number": "1117",
+                "iata": "UA1117",
+                "icao": "UAL1117",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A127BB"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "George Bush Intercontinental",
+                "timezone": "America/Chicago",
+                "iata": "IAH",
+                "icao": "KIAH",
+                "terminal": "E",
+                "gate": "16",
+                "delay": null,
+                "scheduled": "2026-05-18T14:45:00+00:00",
+                "estimated": "2026-05-18T14:45:00+00:00",
+                "actual": "2026-05-18T14:57:00+00:00",
+                "estimated_runway": "2026-05-18T14:57:00+00:00",
+                "actual_runway": "2026-05-18T14:57:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E5",
+                "baggage": "E4",
+                "scheduled": "2026-05-18T16:09:00+00:00",
+                "delay": 12,
+                "estimated": "2026-05-18T15:39:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Air New Zealand",
+                "iata": "NZ",
+                "icao": "ANZ"
+            },
+            "flight": {
+                "number": "6512",
+                "iata": "NZ6512",
+                "icao": "ANZ6512",
+                "codeshared": {
+                    "airline_name": "united airlines",
+                    "airline_iata": "ua",
+                    "airline_icao": "ual",
+                    "flight_number": "1388",
+                    "flight_iata": "ua1388",
+                    "flight_icao": "ual1388"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A6F482"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "George Bush Intercontinental",
+                "timezone": "America/Chicago",
+                "iata": "IAH",
+                "icao": "KIAH",
+                "terminal": "E",
+                "gate": "16",
+                "delay": null,
+                "scheduled": "2026-05-18T14:45:00+00:00",
+                "estimated": "2026-05-18T14:45:00+00:00",
+                "actual": "2026-05-18T14:57:00+00:00",
+                "estimated_runway": "2026-05-18T14:57:00+00:00",
+                "actual_runway": "2026-05-18T14:57:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E5",
+                "baggage": "E4",
+                "scheduled": "2026-05-18T16:09:00+00:00",
+                "delay": 12,
+                "estimated": "2026-05-18T15:39:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Copa Airlines",
+                "iata": "CM",
+                "icao": "CMP"
+            },
+            "flight": {
+                "number": "1319",
+                "iata": "CM1319",
+                "icao": "CMP1319",
+                "codeshared": {
+                    "airline_name": "united airlines",
+                    "airline_iata": "ua",
+                    "airline_icao": "ual",
+                    "flight_number": "1388",
+                    "flight_iata": "ua1388",
+                    "flight_icao": "ual1388"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A6F482"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Fort Worth Alliance",
+                "timezone": "America/Chicago",
+                "iata": "AFW",
+                "icao": "KAFW",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T21:23:00+00:00",
+                "estimated": "2026-05-18T21:23:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": null,
+                "gate": null,
+                "baggage": null,
+                "scheduled": "2026-05-18T21:37:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "FedEx",
+                "iata": "FX",
+                "icao": "FDX"
+            },
+            "flight": {
+                "number": "1058",
+                "iata": "FX1058",
+                "icao": "FDX1058",
+                "codeshared": null
+            },
+            "aircraft": null,
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Charlotte Douglas",
+                "timezone": "America/New_York",
+                "iata": "CLT",
+                "icao": "KCLT",
+                "terminal": null,
+                "gate": "C10",
+                "delay": null,
+                "scheduled": "2026-05-18T22:37:00+00:00",
+                "estimated": "2026-05-18T22:37:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": "D4",
+                "baggage": "D16",
+                "scheduled": "2026-05-19T00:32:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "American Airlines",
+                "iata": "AA",
+                "icao": "AAL"
+            },
+            "flight": {
+                "number": "1391",
+                "iata": "AA1391",
+                "icao": "AAL1391",
+                "codeshared": null
+            },
+            "aircraft": null,
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Nashville International",
+                "timezone": "America/Chicago",
+                "iata": "BNA",
+                "icao": "KBNA",
+                "terminal": null,
+                "gate": "C19",
+                "delay": null,
+                "scheduled": "2026-05-18T18:07:00+00:00",
+                "estimated": "2026-05-18T18:07:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "A",
+                "gate": "A9",
+                "baggage": "A16",
+                "scheduled": "2026-05-18T20:24:00+00:00",
+                "delay": 30,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "AlphaSky",
+                "iata": "AS",
+                "icao": "JAG"
+            },
+            "flight": {
+                "number": "4479",
+                "iata": "AS4479",
+                "icao": "JAG4479",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "1880",
+                    "flight_iata": "aa1880",
+                    "flight_icao": "aal1880"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A762D3"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Hartsfield-jackson Atlanta International",
+                "timezone": "America/New_York",
+                "iata": "ATL",
+                "icao": "KATL",
+                "terminal": "S",
+                "gate": "B33",
+                "delay": null,
+                "scheduled": "2026-05-18T23:05:00+00:00",
+                "estimated": "2026-05-18T23:05:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E14",
+                "baggage": "E14",
+                "scheduled": "2026-05-19T00:35:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Delta Air Lines",
+                "iata": "DL",
+                "icao": "DAL"
+            },
+            "flight": {
+                "number": "818",
+                "iata": "DL818",
+                "icao": "DAL818",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A417C9"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Orlando International",
+                "timezone": "America/New_York",
+                "iata": "MCO",
+                "icao": "KMCO",
+                "terminal": "B",
+                "gate": "54",
+                "delay": null,
+                "scheduled": "2026-05-18T18:01:00+00:00",
+                "estimated": "2026-05-18T18:01:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C36",
+                "baggage": "C26",
+                "scheduled": "2026-05-18T20:07:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qantas",
+                "iata": "QF",
+                "icao": "QFA"
+            },
+            "flight": {
+                "number": "4631",
+                "iata": "QF4631",
+                "icao": "QFA4631",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2321",
+                    "flight_iata": "aa2321",
+                    "flight_icao": "aal2321"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "ACC6D1"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Orlando International",
+                "timezone": "America/New_York",
+                "iata": "MCO",
+                "icao": "KMCO",
+                "terminal": "B",
+                "gate": "54",
+                "delay": null,
+                "scheduled": "2026-05-18T18:01:00+00:00",
+                "estimated": "2026-05-18T18:01:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C36",
+                "baggage": "C26",
+                "scheduled": "2026-05-18T20:07:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "GOL",
+                "iata": "G3",
+                "icao": "GLO"
+            },
+            "flight": {
+                "number": "6349",
+                "iata": "G36349",
+                "icao": "GLO6349",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2321",
+                    "flight_iata": "aa2321",
+                    "flight_icao": "aal2321"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "ACC6D1"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Orlando International",
+                "timezone": "America/New_York",
+                "iata": "MCO",
+                "icao": "KMCO",
+                "terminal": "B",
+                "gate": "54",
+                "delay": null,
+                "scheduled": "2026-05-18T18:01:00+00:00",
+                "estimated": "2026-05-18T18:01:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C36",
+                "baggage": "C26",
+                "scheduled": "2026-05-18T20:07:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "British Airways",
+                "iata": "BA",
+                "icao": "BAW"
+            },
+            "flight": {
+                "number": "4708",
+                "iata": "BA4708",
+                "icao": "BAW4708",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2321",
+                    "flight_iata": "aa2321",
+                    "flight_icao": "aal2321"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "ACC6D1"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "El Paso International Airport",
+                "timezone": "America/Denver",
+                "iata": "ELP",
+                "icao": "KELP",
+                "terminal": null,
+                "gate": "A3",
+                "delay": null,
+                "scheduled": "2026-05-18T17:28:00+00:00",
+                "estimated": "2026-05-18T17:28:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "A",
+                "gate": "A22",
+                "baggage": "A17",
+                "scheduled": "2026-05-18T20:20:00+00:00",
+                "delay": 17,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qatar Airways",
+                "iata": "QR",
+                "icao": "QTR"
+            },
+            "flight": {
+                "number": "9301",
+                "iata": "QR9301",
+                "icao": "QTR9301",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2064",
+                    "flight_iata": "aa2064",
+                    "flight_icao": "aal2064"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A389EB"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Detroit Metropolitan Wayne County",
+                "timezone": "America/Detroit",
+                "iata": "DTW",
+                "icao": "KDTW",
+                "terminal": "M",
+                "gate": "A78",
+                "delay": null,
+                "scheduled": "2026-05-18T15:51:00+00:00",
+                "estimated": "2026-05-18T15:51:00+00:00",
+                "actual": "2026-05-18T15:54:00+00:00",
+                "estimated_runway": "2026-05-18T15:54:00+00:00",
+                "actual_runway": "2026-05-18T15:54:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E16",
+                "baggage": "E15",
+                "scheduled": "2026-05-18T17:42:00+00:00",
+                "delay": 3,
+                "estimated": "2026-05-18T17:17:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "WestJet",
+                "iata": "WS",
+                "icao": "WJA"
+            },
+            "flight": {
+                "number": "7019",
+                "iata": "WS7019",
+                "icao": "WJA7019",
+                "codeshared": {
+                    "airline_name": "delta air lines",
+                    "airline_iata": "dl",
+                    "airline_icao": "dal",
+                    "flight_number": "1543",
+                    "flight_iata": "dl1543",
+                    "flight_icao": "dal1543"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A3D122"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Detroit Metropolitan Wayne County",
+                "timezone": "America/Detroit",
+                "iata": "DTW",
+                "icao": "KDTW",
+                "terminal": "M",
+                "gate": "A78",
+                "delay": null,
+                "scheduled": "2026-05-18T15:51:00+00:00",
+                "estimated": "2026-05-18T15:51:00+00:00",
+                "actual": "2026-05-18T15:54:00+00:00",
+                "estimated_runway": "2026-05-18T15:54:00+00:00",
+                "actual_runway": "2026-05-18T15:54:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E16",
+                "baggage": "E15",
+                "scheduled": "2026-05-18T17:42:00+00:00",
+                "delay": 3,
+                "estimated": "2026-05-18T17:17:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Virgin Atlantic",
+                "iata": "VS",
+                "icao": "VIR"
+            },
+            "flight": {
+                "number": "1771",
+                "iata": "VS1771",
+                "icao": "VIR1771",
+                "codeshared": {
+                    "airline_name": "delta air lines",
+                    "airline_iata": "dl",
+                    "airline_icao": "dal",
+                    "flight_number": "1543",
+                    "flight_iata": "dl1543",
+                    "flight_icao": "dal1543"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A3D122"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Detroit Metropolitan Wayne County",
+                "timezone": "America/Detroit",
+                "iata": "DTW",
+                "icao": "KDTW",
+                "terminal": "M",
+                "gate": "A78",
+                "delay": null,
+                "scheduled": "2026-05-18T15:51:00+00:00",
+                "estimated": "2026-05-18T15:51:00+00:00",
+                "actual": "2026-05-18T15:54:00+00:00",
+                "estimated_runway": "2026-05-18T15:54:00+00:00",
+                "actual_runway": "2026-05-18T15:54:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E16",
+                "baggage": "E15",
+                "scheduled": "2026-05-18T17:42:00+00:00",
+                "delay": 3,
+                "estimated": "2026-05-18T17:17:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "KLM",
+                "iata": "KL",
+                "icao": "KLM"
+            },
+            "flight": {
+                "number": "5720",
+                "iata": "KL5720",
+                "icao": "KLM5720",
+                "codeshared": {
+                    "airline_name": "delta air lines",
+                    "airline_iata": "dl",
+                    "airline_icao": "dal",
+                    "flight_number": "1543",
+                    "flight_iata": "dl1543",
+                    "flight_icao": "dal1543"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A3D122"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Detroit Metropolitan Wayne County",
+                "timezone": "America/Detroit",
+                "iata": "DTW",
+                "icao": "KDTW",
+                "terminal": "M",
+                "gate": "A78",
+                "delay": null,
+                "scheduled": "2026-05-18T15:51:00+00:00",
+                "estimated": "2026-05-18T15:51:00+00:00",
+                "actual": "2026-05-18T15:54:00+00:00",
+                "estimated_runway": "2026-05-18T15:54:00+00:00",
+                "actual_runway": "2026-05-18T15:54:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E16",
+                "baggage": "E15",
+                "scheduled": "2026-05-18T17:42:00+00:00",
+                "delay": 3,
+                "estimated": "2026-05-18T17:17:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Air France",
+                "iata": "AF",
+                "icao": "AFR"
+            },
+            "flight": {
+                "number": "2989",
+                "iata": "AF2989",
+                "icao": "AFR2989",
+                "codeshared": {
+                    "airline_name": "delta air lines",
+                    "airline_iata": "dl",
+                    "airline_icao": "dal",
+                    "flight_number": "1543",
+                    "flight_iata": "dl1543",
+                    "flight_icao": "dal1543"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A3D122"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Charlotte Douglas",
+                "timezone": "America/New_York",
+                "iata": "CLT",
+                "icao": "KCLT",
+                "terminal": null,
+                "gate": "C5",
+                "delay": null,
+                "scheduled": "2026-05-18T16:28:00+00:00",
+                "estimated": "2026-05-18T16:28:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C36",
+                "baggage": "C26",
+                "scheduled": "2026-05-18T18:35:00+00:00",
+                "delay": 18,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qantas",
+                "iata": "QF",
+                "icao": "QFA"
+            },
+            "flight": {
+                "number": "3183",
+                "iata": "QF3183",
+                "icao": "QFA3183",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "1790",
+                    "flight_iata": "aa1790",
+                    "flight_icao": "aal1790"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A560F4"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Charlotte Douglas",
+                "timezone": "America/New_York",
+                "iata": "CLT",
+                "icao": "KCLT",
+                "terminal": null,
+                "gate": "C5",
+                "delay": null,
+                "scheduled": "2026-05-18T16:28:00+00:00",
+                "estimated": "2026-05-18T16:28:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C36",
+                "baggage": "C26",
+                "scheduled": "2026-05-18T18:35:00+00:00",
+                "delay": 18,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Gulf Air",
+                "iata": "GF",
+                "icao": "GFA"
+            },
+            "flight": {
+                "number": "4198",
+                "iata": "GF4198",
+                "icao": "GFA4198",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "1790",
+                    "flight_iata": "aa1790",
+                    "flight_icao": "aal1790"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A560F4"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Charlotte Douglas",
+                "timezone": "America/New_York",
+                "iata": "CLT",
+                "icao": "KCLT",
+                "terminal": null,
+                "gate": "C5",
+                "delay": null,
+                "scheduled": "2026-05-18T16:28:00+00:00",
+                "estimated": "2026-05-18T16:28:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C36",
+                "baggage": "C26",
+                "scheduled": "2026-05-18T18:35:00+00:00",
+                "delay": 18,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "GOL",
+                "iata": "G3",
+                "icao": "GLO"
+            },
+            "flight": {
+                "number": "6136",
+                "iata": "G36136",
+                "icao": "GLO6136",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "1790",
+                    "flight_iata": "aa1790",
+                    "flight_icao": "aal1790"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A560F4"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Charlotte Douglas",
+                "timezone": "America/New_York",
+                "iata": "CLT",
+                "icao": "KCLT",
+                "terminal": null,
+                "gate": "C5",
+                "delay": null,
+                "scheduled": "2026-05-18T16:28:00+00:00",
+                "estimated": "2026-05-18T16:28:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C36",
+                "baggage": "C26",
+                "scheduled": "2026-05-18T18:35:00+00:00",
+                "delay": 18,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "British Airways",
+                "iata": "BA",
+                "icao": "BAW"
+            },
+            "flight": {
+                "number": "6855",
+                "iata": "BA6855",
+                "icao": "BAW6855",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "1790",
+                    "flight_iata": "aa1790",
+                    "flight_icao": "aal1790"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A560F4"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Hartsfield-jackson Atlanta International",
+                "timezone": "America/New_York",
+                "iata": "ATL",
+                "icao": "KATL",
+                "terminal": "S",
+                "gate": "T6",
+                "delay": 10,
+                "scheduled": "2026-05-18T14:47:00+00:00",
+                "estimated": "2026-05-18T14:47:00+00:00",
+                "actual": "2026-05-18T15:25:00+00:00",
+                "estimated_runway": "2026-05-18T15:25:00+00:00",
+                "actual_runway": "2026-05-18T15:25:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E17",
+                "baggage": "E15",
+                "scheduled": "2026-05-18T16:07:00+00:00",
+                "delay": 39,
+                "estimated": "2026-05-18T16:17:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "WestJet",
+                "iata": "WS",
+                "icao": "WJA"
+            },
+            "flight": {
+                "number": "6931",
+                "iata": "WS6931",
+                "icao": "WJA6931",
+                "codeshared": {
+                    "airline_name": "delta air lines",
+                    "airline_iata": "dl",
+                    "airline_icao": "dal",
+                    "flight_number": "374",
+                    "flight_iata": "dl374",
+                    "flight_icao": "dal374"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A3EC93"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Hartsfield-jackson Atlanta International",
+                "timezone": "America/New_York",
+                "iata": "ATL",
+                "icao": "KATL",
+                "terminal": "S",
+                "gate": "T6",
+                "delay": 10,
+                "scheduled": "2026-05-18T14:47:00+00:00",
+                "estimated": "2026-05-18T14:47:00+00:00",
+                "actual": "2026-05-18T15:25:00+00:00",
+                "estimated_runway": "2026-05-18T15:25:00+00:00",
+                "actual_runway": "2026-05-18T15:25:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E17",
+                "baggage": "E15",
+                "scheduled": "2026-05-18T16:07:00+00:00",
+                "delay": 39,
+                "estimated": "2026-05-18T16:17:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Virgin Atlantic",
+                "iata": "VS",
+                "icao": "VIR"
+            },
+            "flight": {
+                "number": "5077",
+                "iata": "VS5077",
+                "icao": "VIR5077",
+                "codeshared": {
+                    "airline_name": "delta air lines",
+                    "airline_iata": "dl",
+                    "airline_icao": "dal",
+                    "flight_number": "374",
+                    "flight_iata": "dl374",
+                    "flight_icao": "dal374"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A3EC93"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Hartsfield-jackson Atlanta International",
+                "timezone": "America/New_York",
+                "iata": "ATL",
+                "icao": "KATL",
+                "terminal": "S",
+                "gate": "T6",
+                "delay": 10,
+                "scheduled": "2026-05-18T14:47:00+00:00",
+                "estimated": "2026-05-18T14:47:00+00:00",
+                "actual": "2026-05-18T15:25:00+00:00",
+                "estimated_runway": "2026-05-18T15:25:00+00:00",
+                "actual_runway": "2026-05-18T15:25:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E17",
+                "baggage": "E15",
+                "scheduled": "2026-05-18T16:07:00+00:00",
+                "delay": 39,
+                "estimated": "2026-05-18T16:17:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "KLM",
+                "iata": "KL",
+                "icao": "KLM"
+            },
+            "flight": {
+                "number": "5108",
+                "iata": "KL5108",
+                "icao": "KLM5108",
+                "codeshared": {
+                    "airline_name": "delta air lines",
+                    "airline_iata": "dl",
+                    "airline_icao": "dal",
+                    "flight_number": "374",
+                    "flight_iata": "dl374",
+                    "flight_icao": "dal374"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A3EC93"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Hartsfield-jackson Atlanta International",
+                "timezone": "America/New_York",
+                "iata": "ATL",
+                "icao": "KATL",
+                "terminal": "S",
+                "gate": "T6",
+                "delay": 10,
+                "scheduled": "2026-05-18T14:47:00+00:00",
+                "estimated": "2026-05-18T14:47:00+00:00",
+                "actual": "2026-05-18T15:25:00+00:00",
+                "estimated_runway": "2026-05-18T15:25:00+00:00",
+                "actual_runway": "2026-05-18T15:25:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E17",
+                "baggage": "E15",
+                "scheduled": "2026-05-18T16:07:00+00:00",
+                "delay": 39,
+                "estimated": "2026-05-18T16:17:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Korean Air",
+                "iata": "KE",
+                "icao": "KAL"
+            },
+            "flight": {
+                "number": "3151",
+                "iata": "KE3151",
+                "icao": "KAL3151",
+                "codeshared": {
+                    "airline_name": "delta air lines",
+                    "airline_iata": "dl",
+                    "airline_icao": "dal",
+                    "flight_number": "374",
+                    "flight_iata": "dl374",
+                    "flight_icao": "dal374"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A3EC93"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Hartsfield-jackson Atlanta International",
+                "timezone": "America/New_York",
+                "iata": "ATL",
+                "icao": "KATL",
+                "terminal": "S",
+                "gate": "T6",
+                "delay": 10,
+                "scheduled": "2026-05-18T14:47:00+00:00",
+                "estimated": "2026-05-18T14:47:00+00:00",
+                "actual": "2026-05-18T15:25:00+00:00",
+                "estimated_runway": "2026-05-18T15:25:00+00:00",
+                "actual_runway": "2026-05-18T15:25:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E17",
+                "baggage": "E15",
+                "scheduled": "2026-05-18T16:07:00+00:00",
+                "delay": 39,
+                "estimated": "2026-05-18T16:17:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Air France",
+                "iata": "AF",
+                "icao": "AFR"
+            },
+            "flight": {
+                "number": "2660",
+                "iata": "AF2660",
+                "icao": "AFR2660",
+                "codeshared": {
+                    "airline_name": "delta air lines",
+                    "airline_iata": "dl",
+                    "airline_icao": "dal",
+                    "flight_number": "374",
+                    "flight_iata": "dl374",
+                    "flight_icao": "dal374"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A3EC93"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "San Antonio International",
+                "timezone": "America/Chicago",
+                "iata": "SAT",
+                "icao": "KSAT",
+                "terminal": "B",
+                "gate": "6",
+                "delay": null,
+                "scheduled": "2026-05-18T20:31:00+00:00",
+                "estimated": "2026-05-18T20:31:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C34",
+                "baggage": "C26",
+                "scheduled": "2026-05-18T21:49:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Royal Jordanian",
+                "iata": "RJ",
+                "icao": "RJA"
+            },
+            "flight": {
+                "number": "7174",
+                "iata": "RJ7174",
+                "icao": "RJA7174",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2368",
+                    "flight_iata": "aa2368",
+                    "flight_icao": "aal2368"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A8A319"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "San Antonio International",
+                "timezone": "America/Chicago",
+                "iata": "SAT",
+                "icao": "KSAT",
+                "terminal": "B",
+                "gate": "6",
+                "delay": null,
+                "scheduled": "2026-05-18T20:31:00+00:00",
+                "estimated": "2026-05-18T20:31:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C34",
+                "baggage": "C26",
+                "scheduled": "2026-05-18T21:49:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qantas",
+                "iata": "QF",
+                "icao": "QFA"
+            },
+            "flight": {
+                "number": "4380",
+                "iata": "QF4380",
+                "icao": "QFA4380",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2368",
+                    "flight_iata": "aa2368",
+                    "flight_icao": "aal2368"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A8A319"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Detroit Metropolitan Wayne County",
+                "timezone": "America/Detroit",
+                "iata": "DTW",
+                "icao": "KDTW",
+                "terminal": "E",
+                "gate": "D30",
+                "delay": null,
+                "scheduled": "2026-05-18T15:42:00+00:00",
+                "estimated": "2026-05-18T15:42:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C2",
+                "baggage": "C4",
+                "scheduled": "2026-05-18T17:49:00+00:00",
+                "delay": 94,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qatar Airways",
+                "iata": "QR",
+                "icao": "QTR"
+            },
+            "flight": {
+                "number": "7617",
+                "iata": "QR7617",
+                "icao": "QTR7617",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2037",
+                    "flight_iata": "aa2037",
+                    "flight_icao": "aal2037"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "AC7E15"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Detroit Metropolitan Wayne County",
+                "timezone": "America/Detroit",
+                "iata": "DTW",
+                "icao": "KDTW",
+                "terminal": "E",
+                "gate": "D30",
+                "delay": null,
+                "scheduled": "2026-05-18T15:42:00+00:00",
+                "estimated": "2026-05-18T15:42:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C2",
+                "baggage": "C4",
+                "scheduled": "2026-05-18T17:49:00+00:00",
+                "delay": 94,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qantas",
+                "iata": "QF",
+                "icao": "QFA"
+            },
+            "flight": {
+                "number": "4663",
+                "iata": "QF4663",
+                "icao": "QFA4663",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2037",
+                    "flight_iata": "aa2037",
+                    "flight_icao": "aal2037"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "AC7E15"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Detroit Metropolitan Wayne County",
+                "timezone": "America/Detroit",
+                "iata": "DTW",
+                "icao": "KDTW",
+                "terminal": "E",
+                "gate": "D30",
+                "delay": null,
+                "scheduled": "2026-05-18T15:42:00+00:00",
+                "estimated": "2026-05-18T15:42:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C2",
+                "baggage": "C4",
+                "scheduled": "2026-05-18T17:49:00+00:00",
+                "delay": 94,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Gulf Air",
+                "iata": "GF",
+                "icao": "GFA"
+            },
+            "flight": {
+                "number": "4255",
+                "iata": "GF4255",
+                "icao": "GFA4255",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2037",
+                    "flight_iata": "aa2037",
+                    "flight_icao": "aal2037"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "AC7E15"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Detroit Metropolitan Wayne County",
+                "timezone": "America/Detroit",
+                "iata": "DTW",
+                "icao": "KDTW",
+                "terminal": "E",
+                "gate": "D30",
+                "delay": null,
+                "scheduled": "2026-05-18T15:42:00+00:00",
+                "estimated": "2026-05-18T15:42:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C2",
+                "baggage": "C4",
+                "scheduled": "2026-05-18T17:49:00+00:00",
+                "delay": 94,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "GOL",
+                "iata": "G3",
+                "icao": "GLO"
+            },
+            "flight": {
+                "number": "6434",
+                "iata": "G36434",
+                "icao": "GLO6434",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2037",
+                    "flight_iata": "aa2037",
+                    "flight_icao": "aal2037"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "AC7E15"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Denver International",
+                "timezone": "America/Denver",
+                "iata": "DEN",
+                "icao": "KDEN",
+                "terminal": null,
+                "gate": "B24",
+                "delay": null,
+                "scheduled": "2026-05-18T13:55:00+00:00",
+                "estimated": "2026-05-18T13:55:00+00:00",
+                "actual": "2026-05-18T14:18:00+00:00",
+                "estimated_runway": "2026-05-18T14:18:00+00:00",
+                "actual_runway": "2026-05-18T14:18:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E6",
+                "baggage": "E5",
+                "scheduled": "2026-05-18T17:03:00+00:00",
+                "delay": 24,
+                "estimated": "2026-05-18T16:52:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Air Canada",
+                "iata": "AC",
+                "icao": "ACA"
+            },
+            "flight": {
+                "number": "3371",
+                "iata": "AC3371",
+                "icao": "ACA3371",
+                "codeshared": {
+                    "airline_name": "united airlines",
+                    "airline_iata": "ua",
+                    "airline_icao": "ual",
+                    "flight_number": "578",
+                    "flight_iata": "ua578",
+                    "flight_icao": "ual578"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A62F93"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Midland International",
+                "timezone": "America/Chicago",
+                "iata": "MAF",
+                "icao": "KMAF",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:24:00+00:00",
+                "estimated": "2026-05-18T20:24:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B38",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:46:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "American Airlines",
+                "iata": "AA",
+                "icao": "AAL"
+            },
+            "flight": {
+                "number": "3729",
+                "iata": "AA3729",
+                "icao": "AAL3729",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A24782"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Midland International",
+                "timezone": "America/Chicago",
+                "iata": "MAF",
+                "icao": "KMAF",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:24:00+00:00",
+                "estimated": "2026-05-18T20:24:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B38",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:46:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qantas",
+                "iata": "QF",
+                "icao": "QFA"
+            },
+            "flight": {
+                "number": "4889",
+                "iata": "QF4889",
+                "icao": "QFA4889",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3729",
+                    "flight_iata": "aa3729",
+                    "flight_icao": "aal3729"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A24782"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Midland International",
+                "timezone": "America/Chicago",
+                "iata": "MAF",
+                "icao": "KMAF",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:24:00+00:00",
+                "estimated": "2026-05-18T20:24:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B38",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:46:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "British Airways",
+                "iata": "BA",
+                "icao": "BAW"
+            },
+            "flight": {
+                "number": "4852",
+                "iata": "BA4852",
+                "icao": "BAW4852",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3729",
+                    "flight_iata": "aa3729",
+                    "flight_icao": "aal3729"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A24782"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Midland International",
+                "timezone": "America/Chicago",
+                "iata": "MAF",
+                "icao": "KMAF",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:24:00+00:00",
+                "estimated": "2026-05-18T20:24:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B38",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:46:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "AlphaSky",
+                "iata": "AS",
+                "icao": "JAG"
+            },
+            "flight": {
+                "number": "4031",
+                "iata": "AS4031",
+                "icao": "JAG4031",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3729",
+                    "flight_iata": "aa3729",
+                    "flight_icao": "aal3729"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A24782"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Lubbock Preston Smith International",
+                "timezone": "America/Chicago",
+                "iata": "LBB",
+                "icao": "KLBB",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:22:00+00:00",
+                "estimated": "2026-05-18T20:22:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B27",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:42:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "American Airlines",
+                "iata": "AA",
+                "icao": "AAL"
+            },
+            "flight": {
+                "number": "3689",
+                "iata": "AA3689",
+                "icao": "AAL3689",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A23C5D"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Lubbock Preston Smith International",
+                "timezone": "America/Chicago",
+                "iata": "LBB",
+                "icao": "KLBB",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:22:00+00:00",
+                "estimated": "2026-05-18T20:22:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B27",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:42:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qantas",
+                "iata": "QF",
+                "icao": "QFA"
+            },
+            "flight": {
+                "number": "3092",
+                "iata": "QF3092",
+                "icao": "QFA3092",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3689",
+                    "flight_iata": "aa3689",
+                    "flight_icao": "aal3689"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A23C5D"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Lubbock Preston Smith International",
+                "timezone": "America/Chicago",
+                "iata": "LBB",
+                "icao": "KLBB",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:22:00+00:00",
+                "estimated": "2026-05-18T20:22:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B27",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:42:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Iberia",
+                "iata": "IB",
+                "icao": "IBE"
+            },
+            "flight": {
+                "number": "8155",
+                "iata": "IB8155",
+                "icao": "IBE8155",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3689",
+                    "flight_iata": "aa3689",
+                    "flight_icao": "aal3689"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A23C5D"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Lubbock Preston Smith International",
+                "timezone": "America/Chicago",
+                "iata": "LBB",
+                "icao": "KLBB",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:22:00+00:00",
+                "estimated": "2026-05-18T20:22:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B27",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:42:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Gulf Air",
+                "iata": "GF",
+                "icao": "GFA"
+            },
+            "flight": {
+                "number": "4295",
+                "iata": "GF4295",
+                "icao": "GFA4295",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3689",
+                    "flight_iata": "aa3689",
+                    "flight_icao": "aal3689"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A23C5D"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Lubbock Preston Smith International",
+                "timezone": "America/Chicago",
+                "iata": "LBB",
+                "icao": "KLBB",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:22:00+00:00",
+                "estimated": "2026-05-18T20:22:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B27",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:42:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "British Airways",
+                "iata": "BA",
+                "icao": "BAW"
+            },
+            "flight": {
+                "number": "4860",
+                "iata": "BA4860",
+                "icao": "BAW4860",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3689",
+                    "flight_iata": "aa3689",
+                    "flight_icao": "aal3689"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A23C5D"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Lubbock Preston Smith International",
+                "timezone": "America/Chicago",
+                "iata": "LBB",
+                "icao": "KLBB",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:22:00+00:00",
+                "estimated": "2026-05-18T20:22:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B27",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:42:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "AlphaSky",
+                "iata": "AS",
+                "icao": "JAG"
+            },
+            "flight": {
+                "number": "4766",
+                "iata": "AS4766",
+                "icao": "JAG4766",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3689",
+                    "flight_iata": "aa3689",
+                    "flight_icao": "aal3689"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A23C5D"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Los Angeles International",
+                "timezone": "America/Los_Angeles",
+                "iata": "LAX",
+                "icao": "KLAX",
+                "terminal": "1",
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T18:56:00+00:00",
+                "estimated": "2026-05-18T18:56:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E20",
+                "baggage": "32",
+                "scheduled": "2026-05-19T00:14:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Frontier",
+                "iata": "F9",
+                "icao": "FFT"
+            },
+            "flight": {
+                "number": "2564",
+                "iata": "F92564",
+                "icao": "FFT2564",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A9969B"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Los Angeles International",
+                "timezone": "America/Los_Angeles",
+                "iata": "LAX",
+                "icao": "KLAX",
+                "terminal": "2",
+                "gate": "20",
+                "delay": null,
+                "scheduled": "2026-05-18T18:55:00+00:00",
+                "estimated": "2026-05-18T18:55:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E15",
+                "baggage": "E15",
+                "scheduled": "2026-05-18T23:54:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Delta Air Lines",
+                "iata": "DL",
+                "icao": "DAL"
+            },
+            "flight": {
+                "number": "420",
+                "iata": "DL420",
+                "icao": "DAL420",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A448DB"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Los Angeles International",
+                "timezone": "America/Los_Angeles",
+                "iata": "LAX",
+                "icao": "KLAX",
+                "terminal": "4",
+                "gate": "46B",
+                "delay": null,
+                "scheduled": "2026-05-18T18:50:00+00:00",
+                "estimated": "2026-05-18T18:50:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": "D34",
+                "baggage": "D31",
+                "scheduled": "2026-05-18T23:52:00+00:00",
+                "delay": 20,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "American Airlines",
+                "iata": "AA",
+                "icao": "AAL"
+            },
+            "flight": {
+                "number": "2767",
+                "iata": "AA2767",
+                "icao": "AAL2767",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A59D5F"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Harry Reid International Airport",
+                "timezone": "America/Los_Angeles",
+                "iata": "LAS",
+                "icao": "KLAS",
+                "terminal": "1",
+                "gate": "D11",
+                "delay": null,
+                "scheduled": "2026-05-18T16:50:00+00:00",
+                "estimated": "2026-05-18T16:50:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": "D18",
+                "baggage": "D16",
+                "scheduled": "2026-05-18T21:42:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Royal Jordanian",
+                "iata": "RJ",
+                "icao": "RJA"
+            },
+            "flight": {
+                "number": "7048",
+                "iata": "RJ7048",
+                "icao": "RJA7048",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2864",
+                    "flight_iata": "aa2864",
+                    "flight_icao": "aal2864"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "ADCA15"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Harry Reid International Airport",
+                "timezone": "America/Los_Angeles",
+                "iata": "LAS",
+                "icao": "KLAS",
+                "terminal": "1",
+                "gate": "D11",
+                "delay": null,
+                "scheduled": "2026-05-18T16:50:00+00:00",
+                "estimated": "2026-05-18T16:50:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": "D18",
+                "baggage": "D16",
+                "scheduled": "2026-05-18T21:42:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qantas",
+                "iata": "QF",
+                "icao": "QFA"
+            },
+            "flight": {
+                "number": "3114",
+                "iata": "QF3114",
+                "icao": "QFA3114",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2864",
+                    "flight_iata": "aa2864",
+                    "flight_icao": "aal2864"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "ADCA15"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Harry Reid International Airport",
+                "timezone": "America/Los_Angeles",
+                "iata": "LAS",
+                "icao": "KLAS",
+                "terminal": "1",
+                "gate": "D11",
+                "delay": null,
+                "scheduled": "2026-05-18T16:50:00+00:00",
+                "estimated": "2026-05-18T16:50:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": "D18",
+                "baggage": "D16",
+                "scheduled": "2026-05-18T21:42:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Gulf Air",
+                "iata": "GF",
+                "icao": "GFA"
+            },
+            "flight": {
+                "number": "4318",
+                "iata": "GF4318",
+                "icao": "GFA4318",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2864",
+                    "flight_iata": "aa2864",
+                    "flight_icao": "aal2864"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "ADCA15"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Harry Reid International Airport",
+                "timezone": "America/Los_Angeles",
+                "iata": "LAS",
+                "icao": "KLAS",
+                "terminal": "1",
+                "gate": "D11",
+                "delay": null,
+                "scheduled": "2026-05-18T16:50:00+00:00",
+                "estimated": "2026-05-18T16:50:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "D",
+                "gate": "D18",
+                "baggage": "D16",
+                "scheduled": "2026-05-18T21:42:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Cathay Pacific",
+                "iata": "CX",
+                "icao": "CPA"
+            },
+            "flight": {
+                "number": "7664",
+                "iata": "CX7664",
+                "icao": "CPA7664",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2864",
+                    "flight_iata": "aa2864",
+                    "flight_icao": "aal2864"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "ADCA15"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Harry Reid International Airport",
+                "timezone": "America/Los_Angeles",
+                "iata": "LAS",
+                "icao": "KLAS",
+                "terminal": "3",
+                "gate": "D25",
+                "delay": null,
+                "scheduled": "2026-05-18T13:55:00+00:00",
+                "estimated": "2026-05-18T13:55:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E20",
+                "baggage": "32",
+                "scheduled": "2026-05-18T19:02:00+00:00",
+                "delay": 16,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Volaris",
+                "iata": "Y4",
+                "icao": "VOI"
+            },
+            "flight": {
+                "number": "2061",
+                "iata": "Y42061",
+                "icao": "VOI2061",
+                "codeshared": {
+                    "airline_name": "frontier",
+                    "airline_iata": "f9",
+                    "airline_icao": "fft",
+                    "flight_number": "1052",
+                    "flight_iata": "f91052",
+                    "flight_icao": "fft1052"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A3904C"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Harry Reid International Airport",
+                "timezone": "America/Los_Angeles",
+                "iata": "LAS",
+                "icao": "KLAS",
+                "terminal": "1",
+                "gate": "D10",
+                "delay": null,
+                "scheduled": "2026-05-18T12:52:00+00:00",
+                "estimated": "2026-05-18T12:52:00+00:00",
+                "actual": "2026-05-18T13:19:00+00:00",
+                "estimated_runway": "2026-05-18T13:19:00+00:00",
+                "actual_runway": "2026-05-18T13:19:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C10",
+                "baggage": "C4",
+                "scheduled": "2026-05-18T17:50:00+00:00",
+                "delay": 27,
+                "estimated": "2026-05-18T17:36:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qatar Airways",
+                "iata": "QR",
+                "icao": "QTR"
+            },
+            "flight": {
+                "number": "9229",
+                "iata": "QR9229",
+                "icao": "QTR9229",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "1292",
+                    "flight_iata": "aa1292",
+                    "flight_icao": "aal1292"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A65408"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Harry Reid International Airport",
+                "timezone": "America/Los_Angeles",
+                "iata": "LAS",
+                "icao": "KLAS",
+                "terminal": "1",
+                "gate": "D10",
+                "delay": null,
+                "scheduled": "2026-05-18T12:52:00+00:00",
+                "estimated": "2026-05-18T12:52:00+00:00",
+                "actual": "2026-05-18T13:19:00+00:00",
+                "estimated_runway": "2026-05-18T13:19:00+00:00",
+                "actual_runway": "2026-05-18T13:19:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C10",
+                "baggage": "C4",
+                "scheduled": "2026-05-18T17:50:00+00:00",
+                "delay": 27,
+                "estimated": "2026-05-18T17:36:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qantas",
+                "iata": "QF",
+                "icao": "QFA"
+            },
+            "flight": {
+                "number": "4607",
+                "iata": "QF4607",
+                "icao": "QFA4607",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "1292",
+                    "flight_iata": "aa1292",
+                    "flight_icao": "aal1292"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A65408"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Harry Reid International Airport",
+                "timezone": "America/Los_Angeles",
+                "iata": "LAS",
+                "icao": "KLAS",
+                "terminal": "1",
+                "gate": "D10",
+                "delay": null,
+                "scheduled": "2026-05-18T12:52:00+00:00",
+                "estimated": "2026-05-18T12:52:00+00:00",
+                "actual": "2026-05-18T13:19:00+00:00",
+                "estimated_runway": "2026-05-18T13:19:00+00:00",
+                "actual_runway": "2026-05-18T13:19:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C10",
+                "baggage": "C4",
+                "scheduled": "2026-05-18T17:50:00+00:00",
+                "delay": 27,
+                "estimated": "2026-05-18T17:36:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Iberia",
+                "iata": "IB",
+                "icao": "IBE"
+            },
+            "flight": {
+                "number": "8010",
+                "iata": "IB8010",
+                "icao": "IBE8010",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "1292",
+                    "flight_iata": "aa1292",
+                    "flight_icao": "aal1292"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A65408"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Harry Reid International Airport",
+                "timezone": "America/Los_Angeles",
+                "iata": "LAS",
+                "icao": "KLAS",
+                "terminal": "1",
+                "gate": "D10",
+                "delay": null,
+                "scheduled": "2026-05-18T12:52:00+00:00",
+                "estimated": "2026-05-18T12:52:00+00:00",
+                "actual": "2026-05-18T13:19:00+00:00",
+                "estimated_runway": "2026-05-18T13:19:00+00:00",
+                "actual_runway": "2026-05-18T13:19:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C10",
+                "baggage": "C4",
+                "scheduled": "2026-05-18T17:50:00+00:00",
+                "delay": 27,
+                "estimated": "2026-05-18T17:36:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "GOL",
+                "iata": "G3",
+                "icao": "GLO"
+            },
+            "flight": {
+                "number": "6281",
+                "iata": "G36281",
+                "icao": "GLO6281",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "1292",
+                    "flight_iata": "aa1292",
+                    "flight_icao": "aal1292"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A65408"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "active",
+            "departure": {
+                "airport": "Harry Reid International Airport",
+                "timezone": "America/Los_Angeles",
+                "iata": "LAS",
+                "icao": "KLAS",
+                "terminal": "1",
+                "gate": "D10",
+                "delay": null,
+                "scheduled": "2026-05-18T12:52:00+00:00",
+                "estimated": "2026-05-18T12:52:00+00:00",
+                "actual": "2026-05-18T13:19:00+00:00",
+                "estimated_runway": "2026-05-18T13:19:00+00:00",
+                "actual_runway": "2026-05-18T13:19:00+00:00"
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "C",
+                "gate": "C10",
+                "baggage": "C4",
+                "scheduled": "2026-05-18T17:50:00+00:00",
+                "delay": 27,
+                "estimated": "2026-05-18T17:36:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "British Airways",
+                "iata": "BA",
+                "icao": "BAW"
+            },
+            "flight": {
+                "number": "2466",
+                "iata": "BA2466",
+                "icao": "BAW2466",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "1292",
+                    "flight_iata": "aa1292",
+                    "flight_icao": "aal1292"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A65408"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Mid-Continent",
+                "timezone": "America/Chicago",
+                "iata": "ICT",
+                "icao": "KICT",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:24:00+00:00",
+                "estimated": "2026-05-18T20:24:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B25",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:50:00+00:00",
+                "delay": 15,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "American Airlines",
+                "iata": "AA",
+                "icao": "AAL"
+            },
+            "flight": {
+                "number": "3660",
+                "iata": "AA3660",
+                "icao": "AAL3660",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A39E0C"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Mid-Continent",
+                "timezone": "America/Chicago",
+                "iata": "ICT",
+                "icao": "KICT",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:24:00+00:00",
+                "estimated": "2026-05-18T20:24:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B25",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:50:00+00:00",
+                "delay": 15,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Royal Jordanian",
+                "iata": "RJ",
+                "icao": "RJA"
+            },
+            "flight": {
+                "number": "7143",
+                "iata": "RJ7143",
+                "icao": "RJA7143",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3660",
+                    "flight_iata": "aa3660",
+                    "flight_icao": "aal3660"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A39E0C"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Mid-Continent",
+                "timezone": "America/Chicago",
+                "iata": "ICT",
+                "icao": "KICT",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:24:00+00:00",
+                "estimated": "2026-05-18T20:24:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B25",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:50:00+00:00",
+                "delay": 15,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qantas",
+                "iata": "QF",
+                "icao": "QFA"
+            },
+            "flight": {
+                "number": "4845",
+                "iata": "QF4845",
+                "icao": "QFA4845",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3660",
+                    "flight_iata": "aa3660",
+                    "flight_icao": "aal3660"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A39E0C"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Mid-Continent",
+                "timezone": "America/Chicago",
+                "iata": "ICT",
+                "icao": "KICT",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:24:00+00:00",
+                "estimated": "2026-05-18T20:24:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B25",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:50:00+00:00",
+                "delay": 15,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "British Airways",
+                "iata": "BA",
+                "icao": "BAW"
+            },
+            "flight": {
+                "number": "1883",
+                "iata": "BA1883",
+                "icao": "BAW1883",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3660",
+                    "flight_iata": "aa3660",
+                    "flight_icao": "aal3660"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A39E0C"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Mid-Continent",
+                "timezone": "America/Chicago",
+                "iata": "ICT",
+                "icao": "KICT",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:24:00+00:00",
+                "estimated": "2026-05-18T20:24:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B25",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:50:00+00:00",
+                "delay": 15,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "AlphaSky",
+                "iata": "AS",
+                "icao": "JAG"
+            },
+            "flight": {
+                "number": "6536",
+                "iata": "AS6536",
+                "icao": "JAG6536",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3660",
+                    "flight_iata": "aa3660",
+                    "flight_icao": "aal3660"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A39E0C"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "George Bush Intercontinental",
+                "timezone": "America/Chicago",
+                "iata": "IAH",
+                "icao": "KIAH",
+                "terminal": "C",
+                "gate": "1",
+                "delay": null,
+                "scheduled": "2026-05-18T20:25:00+00:00",
+                "estimated": "2026-05-18T20:25:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E10",
+                "baggage": "E4",
+                "scheduled": "2026-05-18T21:56:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "United Airlines",
+                "iata": "UA",
+                "icao": "UAL"
+            },
+            "flight": {
+                "number": "1949",
+                "iata": "UA1949",
+                "icao": "UAL1949",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A49F87"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "William P Hobby",
+                "timezone": "America/Chicago",
+                "iata": "HOU",
+                "icao": "KHOU",
+                "terminal": null,
+                "gate": "30",
+                "delay": null,
+                "scheduled": "2026-05-18T20:21:00+00:00",
+                "estimated": "2026-05-18T20:21:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B46",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:50:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "American Airlines",
+                "iata": "AA",
+                "icao": "AAL"
+            },
+            "flight": {
+                "number": "3519",
+                "iata": "AA3519",
+                "icao": "AAL3519",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "AA4CE2"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "William P Hobby",
+                "timezone": "America/Chicago",
+                "iata": "HOU",
+                "icao": "KHOU",
+                "terminal": null,
+                "gate": "30",
+                "delay": null,
+                "scheduled": "2026-05-18T20:21:00+00:00",
+                "estimated": "2026-05-18T20:21:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B46",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:50:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Qantas",
+                "iata": "QF",
+                "icao": "QFA"
+            },
+            "flight": {
+                "number": "3031",
+                "iata": "QF3031",
+                "icao": "QFA3031",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3519",
+                    "flight_iata": "aa3519",
+                    "flight_icao": "aal3519"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "AA4CE2"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "William P Hobby",
+                "timezone": "America/Chicago",
+                "iata": "HOU",
+                "icao": "KHOU",
+                "terminal": null,
+                "gate": "30",
+                "delay": null,
+                "scheduled": "2026-05-18T20:21:00+00:00",
+                "estimated": "2026-05-18T20:21:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B46",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:50:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "British Airways",
+                "iata": "BA",
+                "icao": "BAW"
+            },
+            "flight": {
+                "number": "4433",
+                "iata": "BA4433",
+                "icao": "BAW4433",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3519",
+                    "flight_iata": "aa3519",
+                    "flight_icao": "aal3519"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "AA4CE2"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "William P Hobby",
+                "timezone": "America/Chicago",
+                "iata": "HOU",
+                "icao": "KHOU",
+                "terminal": null,
+                "gate": "30",
+                "delay": null,
+                "scheduled": "2026-05-18T20:21:00+00:00",
+                "estimated": "2026-05-18T20:21:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B46",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:50:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "AlphaSky",
+                "iata": "AS",
+                "icao": "JAG"
+            },
+            "flight": {
+                "number": "4544",
+                "iata": "AS4544",
+                "icao": "JAG4544",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3519",
+                    "flight_iata": "aa3519",
+                    "flight_icao": "aal3519"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "AA4CE2"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "El Paso International Airport",
+                "timezone": "America/Denver",
+                "iata": "ELP",
+                "icao": "KELP",
+                "terminal": null,
+                "gate": "A3",
+                "delay": null,
+                "scheduled": "2026-05-18T17:28:00+00:00",
+                "estimated": "2026-05-18T17:28:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "A",
+                "gate": "A22",
+                "baggage": "A17",
+                "scheduled": "2026-05-18T20:20:00+00:00",
+                "delay": 17,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "AlphaSky",
+                "iata": "AS",
+                "icao": "JAG"
+            },
+            "flight": {
+                "number": "6621",
+                "iata": "AS6621",
+                "icao": "JAG6621",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "2064",
+                    "flight_iata": "aa2064",
+                    "flight_icao": "aal2064"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A389EB"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Detroit Metropolitan Wayne County",
+                "timezone": "America/Detroit",
+                "iata": "DTW",
+                "icao": "KDTW",
+                "terminal": "M",
+                "gate": "A29",
+                "delay": null,
+                "scheduled": "2026-05-18T21:15:00+00:00",
+                "estimated": "2026-05-18T21:15:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E13",
+                "baggage": "E14",
+                "scheduled": "2026-05-18T23:11:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Delta Air Lines",
+                "iata": "DL",
+                "icao": "DAL"
+            },
+            "flight": {
+                "number": "1207",
+                "iata": "DL1207",
+                "icao": "DAL1207",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A4077D"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Corpus Christi International Airport",
+                "timezone": "America/Chicago",
+                "iata": "CRP",
+                "icao": "KCRP",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:10:00+00:00",
+                "estimated": "2026-05-18T20:10:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B46",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:42:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "American Airlines",
+                "iata": "AA",
+                "icao": "AAL"
+            },
+            "flight": {
+                "number": "3542",
+                "iata": "AA3542",
+                "icao": "AAL3542",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A28B5B"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Corpus Christi International Airport",
+                "timezone": "America/Chicago",
+                "iata": "CRP",
+                "icao": "KCRP",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:10:00+00:00",
+                "estimated": "2026-05-18T20:10:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B44",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:42:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Gulf Air",
+                "iata": "GF",
+                "icao": "GFA"
+            },
+            "flight": {
+                "number": "4225",
+                "iata": "GF4225",
+                "icao": "GFA4225",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3542",
+                    "flight_iata": "aa3542",
+                    "flight_icao": "aal3542"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A28B5B"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Corpus Christi International Airport",
+                "timezone": "America/Chicago",
+                "iata": "CRP",
+                "icao": "KCRP",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:10:00+00:00",
+                "estimated": "2026-05-18T20:10:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B44",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:42:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "British Airways",
+                "iata": "BA",
+                "icao": "BAW"
+            },
+            "flight": {
+                "number": "1831",
+                "iata": "BA1831",
+                "icao": "BAW1831",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3542",
+                    "flight_iata": "aa3542",
+                    "flight_icao": "aal3542"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A28B5B"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Corpus Christi International Airport",
+                "timezone": "America/Chicago",
+                "iata": "CRP",
+                "icao": "KCRP",
+                "terminal": null,
+                "gate": null,
+                "delay": null,
+                "scheduled": "2026-05-18T20:10:00+00:00",
+                "estimated": "2026-05-18T20:10:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B44",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:42:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "AlphaSky",
+                "iata": "AS",
+                "icao": "JAG"
+            },
+            "flight": {
+                "number": "6719",
+                "iata": "AS6719",
+                "icao": "JAG6719",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3542",
+                    "flight_iata": "aa3542",
+                    "flight_icao": "aal3542"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A28B5B"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Pierre Elliott Trudeau International",
+                "timezone": "America/Montreal",
+                "iata": "YUL",
+                "icao": "CYUL",
+                "terminal": null,
+                "gate": "C85",
+                "delay": null,
+                "scheduled": "2026-05-18T18:25:00+00:00",
+                "estimated": "2026-05-18T18:25:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "E",
+                "gate": "E2",
+                "baggage": "E5",
+                "scheduled": "2026-05-18T21:45:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "United Airlines",
+                "iata": "UA",
+                "icao": "UAL"
+            },
+            "flight": {
+                "number": "8377",
+                "iata": "UA8377",
+                "icao": "UAL8377",
+                "codeshared": {
+                    "airline_name": "air canada",
+                    "airline_iata": "ac",
+                    "airline_icao": "aca",
+                    "flight_number": "1071",
+                    "flight_iata": "ac1071",
+                    "flight_icao": "aca1071"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "C05EC7"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Northwest Arkansas Regional",
+                "timezone": "America/Chicago",
+                "iata": "XNA",
+                "icao": "KXNA",
+                "terminal": null,
+                "gate": "A4",
+                "delay": null,
+                "scheduled": "2026-05-18T20:20:00+00:00",
+                "estimated": "2026-05-18T20:20:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B47",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:49:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "American Airlines",
+                "iata": "AA",
+                "icao": "AAL"
+            },
+            "flight": {
+                "number": "3904",
+                "iata": "AA3904",
+                "icao": "AAL3904",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A32056"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Northwest Arkansas Regional",
+                "timezone": "America/Chicago",
+                "iata": "XNA",
+                "icao": "KXNA",
+                "terminal": null,
+                "gate": "A4",
+                "delay": null,
+                "scheduled": "2026-05-18T20:20:00+00:00",
+                "estimated": "2026-05-18T20:20:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B37",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:49:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "Gulf Air",
+                "iata": "GF",
+                "icao": "GFA"
+            },
+            "flight": {
+                "number": "6835",
+                "iata": "GF6835",
+                "icao": "GFA6835",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3904",
+                    "flight_iata": "aa3904",
+                    "flight_icao": "aal3904"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A32056"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Northwest Arkansas Regional",
+                "timezone": "America/Chicago",
+                "iata": "XNA",
+                "icao": "KXNA",
+                "terminal": null,
+                "gate": "A4",
+                "delay": null,
+                "scheduled": "2026-05-18T20:20:00+00:00",
+                "estimated": "2026-05-18T20:20:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B37",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:49:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "British Airways",
+                "iata": "BA",
+                "icao": "BAW"
+            },
+            "flight": {
+                "number": "5742",
+                "iata": "BA5742",
+                "icao": "BAW5742",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3904",
+                    "flight_iata": "aa3904",
+                    "flight_icao": "aal3904"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A32056"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Northwest Arkansas Regional",
+                "timezone": "America/Chicago",
+                "iata": "XNA",
+                "icao": "KXNA",
+                "terminal": null,
+                "gate": "A4",
+                "delay": null,
+                "scheduled": "2026-05-18T20:20:00+00:00",
+                "estimated": "2026-05-18T20:20:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B37",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:49:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "AlphaSky",
+                "iata": "AS",
+                "icao": "JAG"
+            },
+            "flight": {
+                "number": "6897",
+                "iata": "AS6897",
+                "icao": "JAG6897",
+                "codeshared": {
+                    "airline_name": "american airlines",
+                    "airline_iata": "aa",
+                    "airline_icao": "aal",
+                    "flight_number": "3904",
+                    "flight_iata": "aa3904",
+                    "flight_icao": "aal3904"
+                }
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A32056"
+            },
+            "live": null
+        },
+        {
+            "flight_date": "2026-05-18",
+            "flight_status": "scheduled",
+            "departure": {
+                "airport": "Tulsa International",
+                "timezone": "America/Chicago",
+                "iata": "TUL",
+                "icao": "KTUL",
+                "terminal": null,
+                "gate": "A7",
+                "delay": null,
+                "scheduled": "2026-05-18T20:16:00+00:00",
+                "estimated": "2026-05-18T20:16:00+00:00",
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "arrival": {
+                "airport": "Dallas/Fort Worth International",
+                "timezone": "America/Chicago",
+                "iata": "DFW",
+                "icao": "KDFW",
+                "terminal": "B",
+                "gate": "B36",
+                "baggage": "B30",
+                "scheduled": "2026-05-18T21:39:00+00:00",
+                "delay": null,
+                "estimated": null,
+                "actual": null,
+                "estimated_runway": null,
+                "actual_runway": null
+            },
+            "airline": {
+                "name": "American Airlines",
+                "iata": "AA",
+                "icao": "AAL"
+            },
+            "flight": {
+                "number": "4103",
+                "iata": "AA4103",
+                "icao": "AAL4103",
+                "codeshared": null
+            },
+            "aircraft": {
+                "registration": null,
+                "iata": null,
+                "icao": null,
+                "icao24": "A2AB6C"
+            },
+            "live": null
+        }
+    ]
+}

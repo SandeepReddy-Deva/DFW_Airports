@@ -1,0 +1,101 @@
+flight_number,airline,flight_status,departure_airport,arrival_airport,scheduled_departure,scheduled_arrival,temperature,wind_speed,short_forecast,precipitation_probability,weather_risk_flag
+JL12,Japan Airlines,scheduled,Haneda Airport,Dallas/Fort Worth International,2026-05-19T10:45:00+00:00,2026-05-19T08:30:00+00:00,77,15 mph,Mostly Cloudy,12,Medium
+AA8139,American Airlines,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,81,15 mph,Chance Showers And Thunderstorms,40,Medium
+QF7,Qantas,scheduled,Sydney Kingsford Smith Airport,Dallas/Fort Worth International,2026-05-19T12:00:00+00:00,2026-05-19T12:30:00+00:00,84,10 mph,Chance Showers And Thunderstorms,40,Medium
+WY6461,Oman Air,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,81,15 mph,Chance Showers And Thunderstorms,40,Medium
+WB1168,RwandAir,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,81,15 mph,Chance Showers And Thunderstorms,40,Medium
+UL3003,SriLankan Airlines,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,81,15 mph,Chance Showers And Thunderstorms,40,Medium
+MH9731,Malaysia Airlines,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,81,15 mph,Chance Showers And Thunderstorms,40,Medium
+B65566,JetBlue,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,81,15 mph,Chance Showers And Thunderstorms,40,Medium
+AS5821,AlphaSky,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,81,15 mph,Chance Showers And Thunderstorms,40,Medium
+KE31,Korean Air,scheduled,Seoul (Incheon),Dallas/Fort Worth International,2026-05-19T09:30:00+00:00,2026-05-19T08:10:00+00:00,77,15 mph,Mostly Cloudy,12,Medium
+DL7869,Delta Air Lines,scheduled,Seoul (Incheon),Dallas/Fort Worth International,2026-05-19T09:30:00+00:00,2026-05-19T08:10:00+00:00,77,15 mph,Mostly Cloudy,12,Medium
+QR731,Qatar Airways,scheduled,Doha International,Dallas/Fort Worth International,2026-05-19T01:25:00+00:00,2026-05-19T10:35:00+00:00,81,15 mph,Chance Showers And Thunderstorms,40,Medium
+EK221,Emirates,scheduled,Dubai,Dallas/Fort Worth International,2026-05-19T02:00:00+00:00,2026-05-19T09:40:00+00:00,78,15 mph,Mostly Cloudy,12,Medium
+KE8245,Korean Air,active,Seoul (Incheon),Dallas/Fort Worth International,2026-05-19T01:35:00+00:00,2026-05-19T00:25:00+00:00,80,15 mph,Partly Cloudy,7,Medium
+BA1669,British Airways,active,Seattle-Tacoma International,Dallas/Fort Worth International,2026-05-18T14:10:00+00:00,2026-05-18T20:15:00+00:00,86,15 mph,Partly Cloudy,12,Medium
+QF3128,Qantas,scheduled,LaGuardia,Dallas/Fort Worth International,2026-05-18T17:58:00+00:00,2026-05-18T21:08:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+QR8772,Qatar Airways,scheduled,Blue Grass,Dallas/Fort Worth International,2026-05-18T18:36:00+00:00,2026-05-18T20:11:00+00:00,86,15 mph,Partly Cloudy,12,Medium
+QR9487,Qatar Airways,active,Denver International,Dallas/Fort Worth International,2026-05-18T14:41:00+00:00,2026-05-18T17:48:00+00:00,90,20 mph,Mostly Sunny,6,High
+QF4303,Qantas,active,Denver International,Dallas/Fort Worth International,2026-05-18T14:41:00+00:00,2026-05-18T17:48:00+00:00,90,20 mph,Mostly Sunny,6,High
+IB4706,Iberia,active,Denver International,Dallas/Fort Worth International,2026-05-18T14:41:00+00:00,2026-05-18T17:48:00+00:00,90,20 mph,Mostly Sunny,6,High
+G36351,GOL,active,Denver International,Dallas/Fort Worth International,2026-05-18T14:41:00+00:00,2026-05-18T17:48:00+00:00,90,20 mph,Mostly Sunny,6,High
+BA6560,British Airways,active,Denver International,Dallas/Fort Worth International,2026-05-18T14:41:00+00:00,2026-05-18T17:48:00+00:00,90,20 mph,Mostly Sunny,6,High
+QR8206,Qatar Airways,scheduled,Mc Ghee Tyson,Dallas/Fort Worth International,2026-05-18T18:54:00+00:00,2026-05-18T20:29:00+00:00,86,15 mph,Partly Cloudy,12,Medium
+F93423,Frontier,scheduled,LaGuardia,Dallas/Fort Worth International,2026-05-18T22:55:00+00:00,2026-05-19T01:49:00+00:00,79,15 mph,Partly Cloudy,3,Medium
+UA1117,United Airlines,scheduled,George Bush Intercontinental,Dallas/Fort Worth International,2026-05-18T22:08:00+00:00,2026-05-18T23:30:00+00:00,81,15 mph,Partly Cloudy,7,Medium
+NZ6512,Air New Zealand,active,George Bush Intercontinental,Dallas/Fort Worth International,2026-05-18T14:45:00+00:00,2026-05-18T16:09:00+00:00,90,20 mph,Mostly Sunny,6,High
+CM1319,Copa Airlines,active,George Bush Intercontinental,Dallas/Fort Worth International,2026-05-18T14:45:00+00:00,2026-05-18T16:09:00+00:00,90,20 mph,Mostly Sunny,6,High
+FX1058,FedEx,scheduled,Fort Worth Alliance,Dallas/Fort Worth International,2026-05-18T21:23:00+00:00,2026-05-18T21:37:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+AA1391,American Airlines,scheduled,Charlotte Douglas,Dallas/Fort Worth International,2026-05-18T22:37:00+00:00,2026-05-19T00:32:00+00:00,80,15 mph,Partly Cloudy,7,Medium
+AS4479,AlphaSky,scheduled,Nashville International,Dallas/Fort Worth International,2026-05-18T18:07:00+00:00,2026-05-18T20:24:00+00:00,86,15 mph,Partly Cloudy,12,Medium
+DL818,Delta Air Lines,scheduled,Hartsfield-jackson Atlanta International,Dallas/Fort Worth International,2026-05-18T23:05:00+00:00,2026-05-19T00:35:00+00:00,80,15 mph,Partly Cloudy,7,Medium
+QF4631,Qantas,scheduled,Orlando International,Dallas/Fort Worth International,2026-05-18T18:01:00+00:00,2026-05-18T20:07:00+00:00,86,15 mph,Partly Cloudy,12,Medium
+G36349,GOL,scheduled,Orlando International,Dallas/Fort Worth International,2026-05-18T18:01:00+00:00,2026-05-18T20:07:00+00:00,86,15 mph,Partly Cloudy,12,Medium
+BA4708,British Airways,scheduled,Orlando International,Dallas/Fort Worth International,2026-05-18T18:01:00+00:00,2026-05-18T20:07:00+00:00,86,15 mph,Partly Cloudy,12,Medium
+QR9301,Qatar Airways,scheduled,El Paso International Airport,Dallas/Fort Worth International,2026-05-18T17:28:00+00:00,2026-05-18T20:20:00+00:00,86,15 mph,Partly Cloudy,12,Medium
+WS7019,WestJet,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:51:00+00:00,2026-05-18T17:42:00+00:00,90,20 mph,Mostly Sunny,6,High
+VS1771,Virgin Atlantic,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:51:00+00:00,2026-05-18T17:42:00+00:00,90,20 mph,Mostly Sunny,6,High
+KL5720,KLM,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:51:00+00:00,2026-05-18T17:42:00+00:00,90,20 mph,Mostly Sunny,6,High
+AF2989,Air France,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:51:00+00:00,2026-05-18T17:42:00+00:00,90,20 mph,Mostly Sunny,6,High
+QF3183,Qantas,active,Charlotte Douglas,Dallas/Fort Worth International,2026-05-18T16:28:00+00:00,2026-05-18T18:35:00+00:00,89,20 mph,Partly Cloudy,6,High
+GF4198,Gulf Air,active,Charlotte Douglas,Dallas/Fort Worth International,2026-05-18T16:28:00+00:00,2026-05-18T18:35:00+00:00,89,20 mph,Partly Cloudy,6,High
+G36136,GOL,active,Charlotte Douglas,Dallas/Fort Worth International,2026-05-18T16:28:00+00:00,2026-05-18T18:35:00+00:00,89,20 mph,Partly Cloudy,6,High
+BA6855,British Airways,active,Charlotte Douglas,Dallas/Fort Worth International,2026-05-18T16:28:00+00:00,2026-05-18T18:35:00+00:00,89,20 mph,Partly Cloudy,6,High
+WS6931,WestJet,active,Hartsfield-jackson Atlanta International,Dallas/Fort Worth International,2026-05-18T14:47:00+00:00,2026-05-18T16:07:00+00:00,90,20 mph,Mostly Sunny,6,High
+VS5077,Virgin Atlantic,active,Hartsfield-jackson Atlanta International,Dallas/Fort Worth International,2026-05-18T14:47:00+00:00,2026-05-18T16:07:00+00:00,90,20 mph,Mostly Sunny,6,High
+KL5108,KLM,active,Hartsfield-jackson Atlanta International,Dallas/Fort Worth International,2026-05-18T14:47:00+00:00,2026-05-18T16:07:00+00:00,90,20 mph,Mostly Sunny,6,High
+KE3151,Korean Air,active,Hartsfield-jackson Atlanta International,Dallas/Fort Worth International,2026-05-18T14:47:00+00:00,2026-05-18T16:07:00+00:00,90,20 mph,Mostly Sunny,6,High
+AF2660,Air France,active,Hartsfield-jackson Atlanta International,Dallas/Fort Worth International,2026-05-18T14:47:00+00:00,2026-05-18T16:07:00+00:00,90,20 mph,Mostly Sunny,6,High
+RJ7174,Royal Jordanian,scheduled,San Antonio International,Dallas/Fort Worth International,2026-05-18T20:31:00+00:00,2026-05-18T21:49:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+QF4380,Qantas,scheduled,San Antonio International,Dallas/Fort Worth International,2026-05-18T20:31:00+00:00,2026-05-18T21:49:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+QR7617,Qatar Airways,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:42:00+00:00,2026-05-18T17:49:00+00:00,90,20 mph,Mostly Sunny,6,High
+QF4663,Qantas,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:42:00+00:00,2026-05-18T17:49:00+00:00,90,20 mph,Mostly Sunny,6,High
+GF4255,Gulf Air,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:42:00+00:00,2026-05-18T17:49:00+00:00,90,20 mph,Mostly Sunny,6,High
+G36434,GOL,active,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T15:42:00+00:00,2026-05-18T17:49:00+00:00,90,20 mph,Mostly Sunny,6,High
+AC3371,Air Canada,active,Denver International,Dallas/Fort Worth International,2026-05-18T13:55:00+00:00,2026-05-18T17:03:00+00:00,90,20 mph,Mostly Sunny,6,High
+AA3729,American Airlines,scheduled,Midland International,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:46:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+QF4889,Qantas,scheduled,Midland International,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:46:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+BA4852,British Airways,scheduled,Midland International,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:46:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+AS4031,AlphaSky,scheduled,Midland International,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:46:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+AA3689,American Airlines,scheduled,Lubbock Preston Smith International,Dallas/Fort Worth International,2026-05-18T20:22:00+00:00,2026-05-18T21:42:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+QF3092,Qantas,scheduled,Lubbock Preston Smith International,Dallas/Fort Worth International,2026-05-18T20:22:00+00:00,2026-05-18T21:42:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+IB8155,Iberia,scheduled,Lubbock Preston Smith International,Dallas/Fort Worth International,2026-05-18T20:22:00+00:00,2026-05-18T21:42:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+GF4295,Gulf Air,scheduled,Lubbock Preston Smith International,Dallas/Fort Worth International,2026-05-18T20:22:00+00:00,2026-05-18T21:42:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+BA4860,British Airways,scheduled,Lubbock Preston Smith International,Dallas/Fort Worth International,2026-05-18T20:22:00+00:00,2026-05-18T21:42:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+AS4766,AlphaSky,scheduled,Lubbock Preston Smith International,Dallas/Fort Worth International,2026-05-18T20:22:00+00:00,2026-05-18T21:42:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+F92564,Frontier,scheduled,Los Angeles International,Dallas/Fort Worth International,2026-05-18T18:56:00+00:00,2026-05-19T00:14:00+00:00,80,15 mph,Partly Cloudy,7,Medium
+DL420,Delta Air Lines,scheduled,Los Angeles International,Dallas/Fort Worth International,2026-05-18T18:55:00+00:00,2026-05-18T23:54:00+00:00,81,15 mph,Partly Cloudy,7,Medium
+AA2767,American Airlines,scheduled,Los Angeles International,Dallas/Fort Worth International,2026-05-18T18:50:00+00:00,2026-05-18T23:52:00+00:00,81,15 mph,Partly Cloudy,7,Medium
+RJ7048,Royal Jordanian,scheduled,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T16:50:00+00:00,2026-05-18T21:42:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+QF3114,Qantas,scheduled,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T16:50:00+00:00,2026-05-18T21:42:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+GF4318,Gulf Air,scheduled,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T16:50:00+00:00,2026-05-18T21:42:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+CX7664,Cathay Pacific,scheduled,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T16:50:00+00:00,2026-05-18T21:42:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+Y42061,Volaris,active,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T13:55:00+00:00,2026-05-18T19:02:00+00:00,88,20 mph,Partly Cloudy,12,High
+QR9229,Qatar Airways,active,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T12:52:00+00:00,2026-05-18T17:50:00+00:00,90,20 mph,Mostly Sunny,6,High
+QF4607,Qantas,active,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T12:52:00+00:00,2026-05-18T17:50:00+00:00,90,20 mph,Mostly Sunny,6,High
+IB8010,Iberia,active,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T12:52:00+00:00,2026-05-18T17:50:00+00:00,90,20 mph,Mostly Sunny,6,High
+G36281,GOL,active,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T12:52:00+00:00,2026-05-18T17:50:00+00:00,90,20 mph,Mostly Sunny,6,High
+BA2466,British Airways,active,Harry Reid International Airport,Dallas/Fort Worth International,2026-05-18T12:52:00+00:00,2026-05-18T17:50:00+00:00,90,20 mph,Mostly Sunny,6,High
+AA3660,American Airlines,scheduled,Mid-Continent,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:50:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+RJ7143,Royal Jordanian,scheduled,Mid-Continent,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:50:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+QF4845,Qantas,scheduled,Mid-Continent,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:50:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+BA1883,British Airways,scheduled,Mid-Continent,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:50:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+AS6536,AlphaSky,scheduled,Mid-Continent,Dallas/Fort Worth International,2026-05-18T20:24:00+00:00,2026-05-18T21:50:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+UA1949,United Airlines,scheduled,George Bush Intercontinental,Dallas/Fort Worth International,2026-05-18T20:25:00+00:00,2026-05-18T21:56:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+AA3519,American Airlines,scheduled,William P Hobby,Dallas/Fort Worth International,2026-05-18T20:21:00+00:00,2026-05-18T21:50:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+QF3031,Qantas,scheduled,William P Hobby,Dallas/Fort Worth International,2026-05-18T20:21:00+00:00,2026-05-18T21:50:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+BA4433,British Airways,scheduled,William P Hobby,Dallas/Fort Worth International,2026-05-18T20:21:00+00:00,2026-05-18T21:50:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+AS4544,AlphaSky,scheduled,William P Hobby,Dallas/Fort Worth International,2026-05-18T20:21:00+00:00,2026-05-18T21:50:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+AS6621,AlphaSky,scheduled,El Paso International Airport,Dallas/Fort Worth International,2026-05-18T17:28:00+00:00,2026-05-18T20:20:00+00:00,86,15 mph,Partly Cloudy,12,Medium
+DL1207,Delta Air Lines,scheduled,Detroit Metropolitan Wayne County,Dallas/Fort Worth International,2026-05-18T21:15:00+00:00,2026-05-18T23:11:00+00:00,81,15 mph,Partly Cloudy,7,Medium
+AA3542,American Airlines,scheduled,Corpus Christi International Airport,Dallas/Fort Worth International,2026-05-18T20:10:00+00:00,2026-05-18T21:42:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+GF4225,Gulf Air,scheduled,Corpus Christi International Airport,Dallas/Fort Worth International,2026-05-18T20:10:00+00:00,2026-05-18T21:42:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+BA1831,British Airways,scheduled,Corpus Christi International Airport,Dallas/Fort Worth International,2026-05-18T20:10:00+00:00,2026-05-18T21:42:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+AS6719,AlphaSky,scheduled,Corpus Christi International Airport,Dallas/Fort Worth International,2026-05-18T20:10:00+00:00,2026-05-18T21:42:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+UA8377,United Airlines,scheduled,Pierre Elliott Trudeau International,Dallas/Fort Worth International,2026-05-18T18:25:00+00:00,2026-05-18T21:45:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+AA3904,American Airlines,scheduled,Northwest Arkansas Regional,Dallas/Fort Worth International,2026-05-18T20:20:00+00:00,2026-05-18T21:49:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+GF6835,Gulf Air,scheduled,Northwest Arkansas Regional,Dallas/Fort Worth International,2026-05-18T20:20:00+00:00,2026-05-18T21:49:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+BA5742,British Airways,scheduled,Northwest Arkansas Regional,Dallas/Fort Worth International,2026-05-18T20:20:00+00:00,2026-05-18T21:49:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+AS6897,AlphaSky,scheduled,Northwest Arkansas Regional,Dallas/Fort Worth International,2026-05-18T20:20:00+00:00,2026-05-18T21:49:00+00:00,83,15 mph,Partly Cloudy,12,Medium
+AA4103,American Airlines,scheduled,Tulsa International,Dallas/Fort Worth International,2026-05-18T20:16:00+00:00,2026-05-18T21:39:00+00:00,83,15 mph,Partly Cloudy,12,Medium

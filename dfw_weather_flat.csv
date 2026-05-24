@@ -1,0 +1,157 @@
+forecast_time,temperature,temperature_unit,wind_speed,wind_direction,short_forecast,precipitation_probability,is_daytime,ingestion_time
+2026-05-18T16:00:00-05:00,90,F,20 mph,S,Mostly Sunny,6,True,2026-05-18T16:44:59.898483
+2026-05-18T17:00:00-05:00,90,F,20 mph,S,Mostly Sunny,6,True,2026-05-18T16:44:59.898483
+2026-05-18T18:00:00-05:00,89,F,20 mph,S,Partly Cloudy,6,False,2026-05-18T16:44:59.898483
+2026-05-18T19:00:00-05:00,88,F,20 mph,S,Partly Cloudy,12,False,2026-05-18T16:44:59.898483
+2026-05-18T20:00:00-05:00,86,F,15 mph,S,Partly Cloudy,12,False,2026-05-18T16:44:59.898483
+2026-05-18T21:00:00-05:00,83,F,15 mph,S,Partly Cloudy,12,False,2026-05-18T16:44:59.898483
+2026-05-18T22:00:00-05:00,82,F,15 mph,S,Mostly Cloudy,7,False,2026-05-18T16:44:59.898483
+2026-05-18T23:00:00-05:00,81,F,15 mph,S,Partly Cloudy,7,False,2026-05-18T16:44:59.898483
+2026-05-19T00:00:00-05:00,80,F,15 mph,S,Partly Cloudy,7,False,2026-05-18T16:44:59.898483
+2026-05-19T01:00:00-05:00,79,F,15 mph,S,Partly Cloudy,3,False,2026-05-18T16:44:59.898483
+2026-05-19T02:00:00-05:00,79,F,15 mph,S,Mostly Cloudy,3,False,2026-05-18T16:44:59.898483
+2026-05-19T03:00:00-05:00,77,F,15 mph,S,Mostly Cloudy,3,False,2026-05-18T16:44:59.898483
+2026-05-19T04:00:00-05:00,77,F,15 mph,S,Mostly Cloudy,4,False,2026-05-18T16:44:59.898483
+2026-05-19T05:00:00-05:00,77,F,15 mph,S,Cloudy,4,False,2026-05-18T16:44:59.898483
+2026-05-19T06:00:00-05:00,76,F,15 mph,S,Mostly Cloudy,4,True,2026-05-18T16:44:59.898483
+2026-05-19T07:00:00-05:00,77,F,10 mph,S,Mostly Cloudy,12,True,2026-05-18T16:44:59.898483
+2026-05-19T08:00:00-05:00,77,F,15 mph,S,Mostly Cloudy,12,True,2026-05-18T16:44:59.898483
+2026-05-19T09:00:00-05:00,78,F,15 mph,S,Mostly Cloudy,12,True,2026-05-18T16:44:59.898483
+2026-05-19T10:00:00-05:00,81,F,15 mph,S,Chance Showers And Thunderstorms,40,True,2026-05-18T16:44:59.898483
+2026-05-19T11:00:00-05:00,83,F,15 mph,S,Chance Showers And Thunderstorms,40,True,2026-05-18T16:44:59.898483
+2026-05-19T12:00:00-05:00,84,F,10 mph,S,Chance Showers And Thunderstorms,40,True,2026-05-18T16:44:59.898483
+2026-05-19T13:00:00-05:00,84,F,10 mph,S,Showers And Thunderstorms,86,True,2026-05-18T16:44:59.898483
+2026-05-19T14:00:00-05:00,85,F,10 mph,S,Showers And Thunderstorms,86,True,2026-05-18T16:44:59.898483
+2026-05-19T15:00:00-05:00,83,F,10 mph,SSW,Showers And Thunderstorms,86,True,2026-05-18T16:44:59.898483
+2026-05-19T16:00:00-05:00,83,F,10 mph,SSE,Showers And Thunderstorms Likely,67,True,2026-05-18T16:44:59.898483
+2026-05-19T17:00:00-05:00,82,F,10 mph,SE,Showers And Thunderstorms Likely,67,True,2026-05-18T16:44:59.898483
+2026-05-19T18:00:00-05:00,80,F,10 mph,E,Showers And Thunderstorms Likely,67,False,2026-05-18T16:44:59.898483
+2026-05-19T19:00:00-05:00,79,F,10 mph,ESE,Chance Showers And Thunderstorms,53,False,2026-05-18T16:44:59.898483
+2026-05-19T20:00:00-05:00,78,F,10 mph,ESE,Chance Showers And Thunderstorms,53,False,2026-05-18T16:44:59.898483
+2026-05-19T21:00:00-05:00,76,F,5 mph,E,Chance Showers And Thunderstorms,53,False,2026-05-18T16:44:59.898483
+2026-05-19T22:00:00-05:00,75,F,5 mph,E,Chance Showers And Thunderstorms,53,False,2026-05-18T16:44:59.898483
+2026-05-19T23:00:00-05:00,74,F,5 mph,E,Chance Showers And Thunderstorms,53,False,2026-05-18T16:44:59.898483
+2026-05-20T00:00:00-05:00,73,F,5 mph,E,Chance Showers And Thunderstorms,53,False,2026-05-18T16:44:59.898483
+2026-05-20T01:00:00-05:00,73,F,5 mph,ESE,Chance Showers And Thunderstorms,39,False,2026-05-18T16:44:59.898483
+2026-05-20T02:00:00-05:00,72,F,5 mph,E,Chance Showers And Thunderstorms,39,False,2026-05-18T16:44:59.898483
+2026-05-20T03:00:00-05:00,72,F,5 mph,ENE,Chance Showers And Thunderstorms,39,False,2026-05-18T16:44:59.898483
+2026-05-20T04:00:00-05:00,72,F,5 mph,NE,Chance Showers And Thunderstorms,38,False,2026-05-18T16:44:59.898483
+2026-05-20T05:00:00-05:00,70,F,5 mph,NE,Chance Showers And Thunderstorms,38,False,2026-05-18T16:44:59.898483
+2026-05-20T06:00:00-05:00,70,F,5 mph,NE,Chance Showers And Thunderstorms,38,True,2026-05-18T16:44:59.898483
+2026-05-20T07:00:00-05:00,70,F,5 mph,NE,Chance Showers And Thunderstorms,49,True,2026-05-18T16:44:59.898483
+2026-05-20T08:00:00-05:00,69,F,5 mph,NE,Chance Showers And Thunderstorms,49,True,2026-05-18T16:44:59.898483
+2026-05-20T09:00:00-05:00,71,F,5 mph,NE,Chance Showers And Thunderstorms,49,True,2026-05-18T16:44:59.898483
+2026-05-20T10:00:00-05:00,74,F,5 mph,NE,Chance Showers And Thunderstorms,49,True,2026-05-18T16:44:59.898483
+2026-05-20T11:00:00-05:00,76,F,5 mph,NE,Chance Showers And Thunderstorms,49,True,2026-05-18T16:44:59.898483
+2026-05-20T12:00:00-05:00,77,F,5 mph,NE,Chance Showers And Thunderstorms,49,True,2026-05-18T16:44:59.898483
+2026-05-20T13:00:00-05:00,78,F,5 mph,NE,Showers And Thunderstorms Likely,62,True,2026-05-18T16:44:59.898483
+2026-05-20T14:00:00-05:00,80,F,5 mph,NE,Showers And Thunderstorms Likely,62,True,2026-05-18T16:44:59.898483
+2026-05-20T15:00:00-05:00,80,F,5 mph,ENE,Showers And Thunderstorms Likely,62,True,2026-05-18T16:44:59.898483
+2026-05-20T16:00:00-05:00,80,F,5 mph,ENE,Showers And Thunderstorms Likely,62,True,2026-05-18T16:44:59.898483
+2026-05-20T17:00:00-05:00,80,F,5 mph,ENE,Showers And Thunderstorms Likely,62,True,2026-05-18T16:44:59.898483
+2026-05-20T18:00:00-05:00,79,F,10 mph,E,Showers And Thunderstorms Likely,62,False,2026-05-18T16:44:59.898483
+2026-05-20T19:00:00-05:00,78,F,10 mph,E,Showers And Thunderstorms Likely,59,False,2026-05-18T16:44:59.898483
+2026-05-20T20:00:00-05:00,76,F,10 mph,E,Showers And Thunderstorms Likely,59,False,2026-05-18T16:44:59.898483
+2026-05-20T21:00:00-05:00,75,F,5 mph,E,Showers And Thunderstorms Likely,59,False,2026-05-18T16:44:59.898483
+2026-05-20T22:00:00-05:00,73,F,5 mph,E,Showers And Thunderstorms Likely,59,False,2026-05-18T16:44:59.898483
+2026-05-20T23:00:00-05:00,72,F,5 mph,E,Showers And Thunderstorms Likely,59,False,2026-05-18T16:44:59.898483
+2026-05-21T00:00:00-05:00,71,F,5 mph,E,Showers And Thunderstorms Likely,59,False,2026-05-18T16:44:59.898483
+2026-05-21T01:00:00-05:00,71,F,5 mph,E,Showers And Thunderstorms Likely,70,False,2026-05-18T16:44:59.898483
+2026-05-21T02:00:00-05:00,70,F,5 mph,E,Showers And Thunderstorms Likely,70,False,2026-05-18T16:44:59.898483
+2026-05-21T03:00:00-05:00,70,F,5 mph,ESE,Showers And Thunderstorms Likely,70,False,2026-05-18T16:44:59.898483
+2026-05-21T04:00:00-05:00,69,F,5 mph,ESE,Showers And Thunderstorms Likely,70,False,2026-05-18T16:44:59.898483
+2026-05-21T05:00:00-05:00,68,F,5 mph,ESE,Showers And Thunderstorms Likely,70,False,2026-05-18T16:44:59.898483
+2026-05-21T06:00:00-05:00,68,F,5 mph,ESE,Showers And Thunderstorms Likely,70,True,2026-05-18T16:44:59.898483
+2026-05-21T07:00:00-05:00,67,F,5 mph,ESE,Showers And Thunderstorms Likely,74,True,2026-05-18T16:44:59.898483
+2026-05-21T08:00:00-05:00,69,F,5 mph,ESE,Showers And Thunderstorms Likely,74,True,2026-05-18T16:44:59.898483
+2026-05-21T09:00:00-05:00,70,F,5 mph,SSE,Showers And Thunderstorms Likely,74,True,2026-05-18T16:44:59.898483
+2026-05-21T10:00:00-05:00,72,F,5 mph,SSE,Showers And Thunderstorms Likely,74,True,2026-05-18T16:44:59.898483
+2026-05-21T11:00:00-05:00,73,F,5 mph,SSE,Showers And Thunderstorms Likely,74,True,2026-05-18T16:44:59.898483
+2026-05-21T12:00:00-05:00,75,F,5 mph,SSE,Showers And Thunderstorms Likely,74,True,2026-05-18T16:44:59.898483
+2026-05-21T13:00:00-05:00,75,F,5 mph,SSE,Showers And Thunderstorms,84,True,2026-05-18T16:44:59.898483
+2026-05-21T14:00:00-05:00,76,F,5 mph,SSE,Showers And Thunderstorms,84,True,2026-05-18T16:44:59.898483
+2026-05-21T15:00:00-05:00,77,F,5 mph,S,Showers And Thunderstorms,84,True,2026-05-18T16:44:59.898483
+2026-05-21T16:00:00-05:00,77,F,5 mph,S,Showers And Thunderstorms,84,True,2026-05-18T16:44:59.898483
+2026-05-21T17:00:00-05:00,76,F,5 mph,S,Showers And Thunderstorms,84,True,2026-05-18T16:44:59.898483
+2026-05-21T18:00:00-05:00,76,F,5 mph,S,Showers And Thunderstorms,84,False,2026-05-18T16:44:59.898483
+2026-05-21T19:00:00-05:00,75,F,5 mph,SSE,Showers And Thunderstorms Likely,60,False,2026-05-18T16:44:59.898483
+2026-05-21T20:00:00-05:00,74,F,5 mph,SSE,Showers And Thunderstorms Likely,60,False,2026-05-18T16:44:59.898483
+2026-05-21T21:00:00-05:00,73,F,5 mph,SSE,Showers And Thunderstorms Likely,60,False,2026-05-18T16:44:59.898483
+2026-05-21T22:00:00-05:00,72,F,5 mph,SSE,Showers And Thunderstorms Likely,60,False,2026-05-18T16:44:59.898483
+2026-05-21T23:00:00-05:00,71,F,5 mph,SSE,Showers And Thunderstorms Likely,60,False,2026-05-18T16:44:59.898483
+2026-05-22T00:00:00-05:00,71,F,5 mph,SSE,Showers And Thunderstorms Likely,60,False,2026-05-18T16:44:59.898483
+2026-05-22T01:00:00-05:00,70,F,5 mph,SSE,Chance Showers And Thunderstorms,30,False,2026-05-18T16:44:59.898483
+2026-05-22T02:00:00-05:00,69,F,5 mph,SSE,Chance Showers And Thunderstorms,30,False,2026-05-18T16:44:59.898483
+2026-05-22T03:00:00-05:00,69,F,5 mph,S,Chance Showers And Thunderstorms,30,False,2026-05-18T16:44:59.898483
+2026-05-22T04:00:00-05:00,68,F,5 mph,S,Chance Showers And Thunderstorms,30,False,2026-05-18T16:44:59.898483
+2026-05-22T05:00:00-05:00,68,F,5 mph,S,Chance Showers And Thunderstorms,30,False,2026-05-18T16:44:59.898483
+2026-05-22T06:00:00-05:00,67,F,5 mph,S,Chance Showers And Thunderstorms,30,True,2026-05-18T16:44:59.898483
+2026-05-22T07:00:00-05:00,68,F,5 mph,S,Slight Chance Showers And Thunderstorms,19,True,2026-05-18T16:44:59.898483
+2026-05-22T08:00:00-05:00,70,F,5 mph,S,Slight Chance Showers And Thunderstorms,19,True,2026-05-18T16:44:59.898483
+2026-05-22T09:00:00-05:00,72,F,5 mph,S,Slight Chance Showers And Thunderstorms,19,True,2026-05-18T16:44:59.898483
+2026-05-22T10:00:00-05:00,74,F,5 mph,S,Slight Chance Showers And Thunderstorms,19,True,2026-05-18T16:44:59.898483
+2026-05-22T11:00:00-05:00,76,F,5 mph,S,Slight Chance Showers And Thunderstorms,19,True,2026-05-18T16:44:59.898483
+2026-05-22T12:00:00-05:00,78,F,5 mph,S,Slight Chance Showers And Thunderstorms,19,True,2026-05-18T16:44:59.898483
+2026-05-22T13:00:00-05:00,79,F,5 mph,S,Chance Showers And Thunderstorms,33,True,2026-05-18T16:44:59.898483
+2026-05-22T14:00:00-05:00,80,F,5 mph,S,Chance Showers And Thunderstorms,33,True,2026-05-18T16:44:59.898483
+2026-05-22T15:00:00-05:00,81,F,5 mph,S,Chance Showers And Thunderstorms,33,True,2026-05-18T16:44:59.898483
+2026-05-22T16:00:00-05:00,81,F,5 mph,SSE,Chance Showers And Thunderstorms,33,True,2026-05-18T16:44:59.898483
+2026-05-22T17:00:00-05:00,81,F,5 mph,SSE,Chance Showers And Thunderstorms,33,True,2026-05-18T16:44:59.898483
+2026-05-22T18:00:00-05:00,81,F,10 mph,SSE,Chance Showers And Thunderstorms,33,False,2026-05-18T16:44:59.898483
+2026-05-22T19:00:00-05:00,80,F,10 mph,SSE,Chance Showers And Thunderstorms,35,False,2026-05-18T16:44:59.898483
+2026-05-22T20:00:00-05:00,79,F,10 mph,SSE,Chance Showers And Thunderstorms,35,False,2026-05-18T16:44:59.898483
+2026-05-22T21:00:00-05:00,77,F,10 mph,SSE,Chance Showers And Thunderstorms,35,False,2026-05-18T16:44:59.898483
+2026-05-22T22:00:00-05:00,75,F,10 mph,SSE,Chance Showers And Thunderstorms,35,False,2026-05-18T16:44:59.898483
+2026-05-22T23:00:00-05:00,74,F,5 mph,SSE,Chance Showers And Thunderstorms,35,False,2026-05-18T16:44:59.898483
+2026-05-23T00:00:00-05:00,73,F,5 mph,S,Chance Showers And Thunderstorms,35,False,2026-05-18T16:44:59.898483
+2026-05-23T01:00:00-05:00,72,F,5 mph,S,Chance Showers And Thunderstorms,32,False,2026-05-18T16:44:59.898483
+2026-05-23T02:00:00-05:00,71,F,5 mph,S,Chance Showers And Thunderstorms,32,False,2026-05-18T16:44:59.898483
+2026-05-23T03:00:00-05:00,70,F,5 mph,SSE,Chance Showers And Thunderstorms,32,False,2026-05-18T16:44:59.898483
+2026-05-23T04:00:00-05:00,69,F,5 mph,SSE,Chance Showers And Thunderstorms,32,False,2026-05-18T16:44:59.898483
+2026-05-23T05:00:00-05:00,68,F,5 mph,SSE,Chance Showers And Thunderstorms,32,False,2026-05-18T16:44:59.898483
+2026-05-23T06:00:00-05:00,68,F,5 mph,SSE,Chance Showers And Thunderstorms,32,True,2026-05-18T16:44:59.898483
+2026-05-23T07:00:00-05:00,69,F,5 mph,SSE,Slight Chance Showers And Thunderstorms,24,True,2026-05-18T16:44:59.898483
+2026-05-23T08:00:00-05:00,70,F,5 mph,SSE,Slight Chance Showers And Thunderstorms,24,True,2026-05-18T16:44:59.898483
+2026-05-23T09:00:00-05:00,72,F,5 mph,S,Slight Chance Showers And Thunderstorms,24,True,2026-05-18T16:44:59.898483
+2026-05-23T10:00:00-05:00,74,F,5 mph,S,Slight Chance Showers And Thunderstorms,24,True,2026-05-18T16:44:59.898483
+2026-05-23T11:00:00-05:00,76,F,5 mph,S,Slight Chance Showers And Thunderstorms,24,True,2026-05-18T16:44:59.898483
+2026-05-23T12:00:00-05:00,78,F,5 mph,SSE,Slight Chance Showers And Thunderstorms,24,True,2026-05-18T16:44:59.898483
+2026-05-23T13:00:00-05:00,79,F,5 mph,SSE,Chance Showers And Thunderstorms,44,True,2026-05-18T16:44:59.898483
+2026-05-23T14:00:00-05:00,80,F,5 mph,SSE,Chance Showers And Thunderstorms,44,True,2026-05-18T16:44:59.898483
+2026-05-23T15:00:00-05:00,81,F,5 mph,SSE,Chance Showers And Thunderstorms,44,True,2026-05-18T16:44:59.898483
+2026-05-23T16:00:00-05:00,81,F,10 mph,SSE,Chance Showers And Thunderstorms,44,True,2026-05-18T16:44:59.898483
+2026-05-23T17:00:00-05:00,81,F,10 mph,SSE,Chance Showers And Thunderstorms,44,True,2026-05-18T16:44:59.898483
+2026-05-23T18:00:00-05:00,81,F,10 mph,SE,Chance Showers And Thunderstorms,44,False,2026-05-18T16:44:59.898483
+2026-05-23T19:00:00-05:00,80,F,10 mph,SE,Showers And Thunderstorms Likely,55,False,2026-05-18T16:44:59.898483
+2026-05-23T20:00:00-05:00,78,F,10 mph,SE,Showers And Thunderstorms Likely,55,False,2026-05-18T16:44:59.898483
+2026-05-23T21:00:00-05:00,76,F,5 mph,SE,Showers And Thunderstorms Likely,55,False,2026-05-18T16:44:59.898483
+2026-05-23T22:00:00-05:00,74,F,5 mph,SE,Showers And Thunderstorms Likely,55,False,2026-05-18T16:44:59.898483
+2026-05-23T23:00:00-05:00,73,F,5 mph,SE,Showers And Thunderstorms Likely,55,False,2026-05-18T16:44:59.898483
+2026-05-24T00:00:00-05:00,72,F,5 mph,SE,Showers And Thunderstorms Likely,55,False,2026-05-18T16:44:59.898483
+2026-05-24T01:00:00-05:00,71,F,5 mph,SE,Chance Showers And Thunderstorms,40,False,2026-05-18T16:44:59.898483
+2026-05-24T02:00:00-05:00,70,F,5 mph,SE,Chance Showers And Thunderstorms,40,False,2026-05-18T16:44:59.898483
+2026-05-24T03:00:00-05:00,70,F,5 mph,SSE,Chance Showers And Thunderstorms,40,False,2026-05-18T16:44:59.898483
+2026-05-24T04:00:00-05:00,69,F,5 mph,SSE,Chance Showers And Thunderstorms,40,False,2026-05-18T16:44:59.898483
+2026-05-24T05:00:00-05:00,68,F,5 mph,SSE,Chance Showers And Thunderstorms,40,False,2026-05-18T16:44:59.898483
+2026-05-24T06:00:00-05:00,68,F,5 mph,SE,Chance Showers And Thunderstorms,40,True,2026-05-18T16:44:59.898483
+2026-05-24T07:00:00-05:00,68,F,5 mph,SE,Chance Showers And Thunderstorms,39,True,2026-05-18T16:44:59.898483
+2026-05-24T08:00:00-05:00,69,F,5 mph,SSE,Chance Showers And Thunderstorms,39,True,2026-05-18T16:44:59.898483
+2026-05-24T09:00:00-05:00,72,F,5 mph,SSE,Chance Showers And Thunderstorms,39,True,2026-05-18T16:44:59.898483
+2026-05-24T10:00:00-05:00,74,F,5 mph,SSE,Chance Showers And Thunderstorms,39,True,2026-05-18T16:44:59.898483
+2026-05-24T11:00:00-05:00,76,F,5 mph,SSE,Chance Showers And Thunderstorms,39,True,2026-05-18T16:44:59.898483
+2026-05-24T12:00:00-05:00,78,F,5 mph,SSE,Chance Showers And Thunderstorms,39,True,2026-05-18T16:44:59.898483
+2026-05-24T13:00:00-05:00,80,F,5 mph,SSE,Chance Showers And Thunderstorms,47,True,2026-05-18T16:44:59.898483
+2026-05-24T14:00:00-05:00,81,F,5 mph,SSE,Chance Showers And Thunderstorms,47,True,2026-05-18T16:44:59.898483
+2026-05-24T15:00:00-05:00,82,F,5 mph,SE,Chance Showers And Thunderstorms,47,True,2026-05-18T16:44:59.898483
+2026-05-24T16:00:00-05:00,82,F,5 mph,SE,Chance Showers And Thunderstorms,47,True,2026-05-18T16:44:59.898483
+2026-05-24T17:00:00-05:00,82,F,10 mph,SE,Chance Showers And Thunderstorms,47,True,2026-05-18T16:44:59.898483
+2026-05-24T18:00:00-05:00,81,F,10 mph,ESE,Chance Showers And Thunderstorms,47,False,2026-05-18T16:44:59.898483
+2026-05-24T19:00:00-05:00,80,F,10 mph,ESE,Chance Showers And Thunderstorms,38,False,2026-05-18T16:44:59.898483
+2026-05-24T20:00:00-05:00,78,F,5 mph,ESE,Chance Showers And Thunderstorms,38,False,2026-05-18T16:44:59.898483
+2026-05-24T21:00:00-05:00,76,F,5 mph,ESE,Chance Showers And Thunderstorms,38,False,2026-05-18T16:44:59.898483
+2026-05-24T22:00:00-05:00,74,F,5 mph,ESE,Chance Showers And Thunderstorms,38,False,2026-05-18T16:44:59.898483
+2026-05-24T23:00:00-05:00,73,F,5 mph,ESE,Chance Showers And Thunderstorms,38,False,2026-05-18T16:44:59.898483
+2026-05-25T00:00:00-05:00,73,F,5 mph,SE,Chance Showers And Thunderstorms,38,False,2026-05-18T16:44:59.898483
+2026-05-25T01:00:00-05:00,72,F,5 mph,SE,Chance Showers And Thunderstorms,30,False,2026-05-18T16:44:59.898483
+2026-05-25T02:00:00-05:00,71,F,5 mph,SE,Chance Showers And Thunderstorms,30,False,2026-05-18T16:44:59.898483
+2026-05-25T03:00:00-05:00,70,F,5 mph,SE,Chance Showers And Thunderstorms,30,False,2026-05-18T16:44:59.898483
